@@ -107,16 +107,19 @@ Reúne recursos incorporados em versões posteriores ao Java 8. Alguns mudam com
 
 ### Concorrência
 
-Concorrência é a capacidade de fazer várias tarefas progredirem durante o mesmo período, como atender outras requisições enquanto uma aguarda o banco. Este grupo explica como iniciar e compor tarefas, receber resultados, tratar cancelamentos e coordenar o acesso a dados compartilhados.
+Concorrência é a capacidade de fazer várias tarefas progredirem durante o mesmo período, como atender outras requisições enquanto uma aguarda o banco. Este grupo explica como executar e compor tarefas, coordenar o acesso a dados compartilhados e diagnosticar esperas, tentativas repetidas e esgotamento de capacidade.
 
 [Guia de concorrência](src/main/java/org/aprenderjava/concorrencia/README.md)
 
 - [Threads, Runnable e interrupção](src/main/java/org/aprenderjava/concorrencia/threads/README.md)
 - [Executores, Callable e Future](src/main/java/org/aprenderjava/concorrencia/future/README.md)
+- [Saturação de pools e backpressure](src/main/java/org/aprenderjava/concorrencia/saturacao/README.md)
 - [CompletableFuture](src/main/java/org/aprenderjava/concorrencia/completable/README.md)
 - [Condições de corrida, sincronização e visibilidade](src/main/java/org/aprenderjava/concorrencia/sincronizacao/README.md)
 - [Fork/Join](src/main/java/org/aprenderjava/concorrencia/forkjoin/README.md)
 - [Locks, deadlock e prevenção](src/main/java/org/aprenderjava/concorrencia/deadlock/README.md)
+- [Thread starvation e acesso justo](src/main/java/org/aprenderjava/concorrencia/starvation/README.md)
+- [Livelock](src/main/java/org/aprenderjava/concorrencia/livelock/README.md)
 - [Threads virtuais](src/main/java/org/aprenderjava/concorrencia/virtuais/README.md)
 
 ### Padrões criacionais

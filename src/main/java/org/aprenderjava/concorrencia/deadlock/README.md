@@ -10,6 +10,8 @@ Estude deadlock para diagnosticar situações em que várias tarefas param esper
 
 O deadlock do exemplo forma um ciclo de dependência. A primeira thread possui A e espera B, enquanto a segunda possui B e espera A. `ThreadMXBean` examina os bloqueios para detectar esse ciclo. Se todas as operações adquirem A antes de B, ninguém pode reservar B e esperar A, eliminando essa possibilidade de ciclo.
 
+No diagnóstico de uma aplicação, verifique também a capacidade disponível para executar tarefas dependentes e a frequência de novas tentativas. [Thread starvation](../starvation/README.md) · [Livelock](../livelock/README.md)
+
 ## Exemplos
 
 O teste inicia uma JVM filha e confirma que ThreadMXBean encontrou os dois participantes do ciclo.

@@ -12,6 +12,8 @@ Use threads virtuais quando precisa manter muitas tarefas concorrentes que passa
 
 A JVM executa threads virtuais sobre threads de plataforma chamadas portadoras. Em muitos bloqueios de I/O, a thread virtual pode liberar a portadora até poder progredir. Isso permite aumentar a concorrência em cargas com espera. Um semáforo controla o acesso simultâneo a um recurso com capacidade própria, como um pool de conexões.
 
+No Java 21, uma thread virtual que bloqueia dentro de um bloco `synchronized` ou de código nativo pode manter sua portadora ocupada (*pinning*). Se isso acontece com frequência e por muito tempo, sobra menos capacidade para executar outras threads virtuais. O evento `jdk.VirtualThreadPinned` do JDK Flight Recorder ajuda a localizar esses casos. [Guia de threads virtuais do Java 21](https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html)
+
 ## Exemplos
 
 Duas tarefas sinalizam que são virtuais e que rodam em threads distintas.

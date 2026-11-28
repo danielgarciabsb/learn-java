@@ -12,6 +12,8 @@ Use `ExecutorService` quando um componente precisa enviar tarefas para execuçã
 
 `submit()` entrega a tarefa ao executor e devolve um `Future` que acompanha sua conclusão. Quando a tarefa falha, `get()` expõe a causa em `ExecutionException`. O prazo de `get(timeout, unidade)` limita o tempo do chamador, e `cancel(true)` solicita interrupção se a tarefa já estiver executando. Depois do sucesso, `resultNow()` obtém o valor imediatamente.
 
+Uma tarefa que chama `get()` para aguardar outra tarefa do mesmo pool ocupa um worker durante a espera. Quando todos os workers estão ocupados, a tarefa dependente pode ficar presa na fila. Ao definir o executor, considere também como ele reage quando sua capacidade de receber trabalho se esgota. [Thread starvation](../starvation/README.md) · [Saturação e backpressure](../saturacao/README.md)
+
 ## Exemplos
 
 A tarefa calcula 21, e uma segunda tarefa lança uma exceção que chega como causa de ExecutionException.
