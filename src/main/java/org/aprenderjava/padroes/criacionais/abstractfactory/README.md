@@ -4,6 +4,10 @@ Cria famílias de componentes compatíveis. FabricaTela oferece operações para
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Abstract Factory quando vários objetos precisam pertencer à mesma família. Um editor com suporte a diferentes plataformas pode criar menus, diálogos e barras de ferramentas pela fábrica da plataforma escolhida. O código que monta a janela usa os mesmos contratos e recebe componentes compatíveis.
+
 ## Exemplos
 
 O cliente recebe botão e menu claros sem escolher classes individuais.

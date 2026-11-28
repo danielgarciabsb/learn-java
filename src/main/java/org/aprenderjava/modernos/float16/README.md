@@ -4,6 +4,10 @@ Converte números de ponto flutuante entre float e IEEE 754 binary16. Float.floa
 
 As duas operações de conversão foram adicionadas ao Java 20.
 
+## Para que serve
+
+Use representações de meia precisão quando um dispositivo, arquivo ou protocolo exige IEEE 754 `binary16`, como um buffer para processamento gráfico. Essas conversões permitem ler e escrever os bits esperados, desde que a aplicação aceite a perda de precisão envolvida.
+
 ## Exemplos
 
 O valor 1,5 é representável em meia precisão e volta exatamente.

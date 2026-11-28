@@ -4,6 +4,10 @@ Executa tarefas independentes em threads virtuais do Java 21. Executors.newVirtu
 
 Threads virtuais se tornaram definitivas no Java 21 (JEP 444), após preview no 19 e no 20.
 
+## Para que serve
+
+Use threads virtuais quando precisa manter muitas tarefas concorrentes que passam boa parte do tempo aguardando I/O, como chamadas HTTP. Cada tarefa pode usar código bloqueante comum. Se o serviço remoto ou o banco tiver capacidade limitada, um semáforo pode limitar quantas tarefas o acessam ao mesmo tempo.
+
 ## Exemplos
 
 Duas tarefas sinalizam que são virtuais e que rodam em threads distintas.

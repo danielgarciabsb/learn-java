@@ -4,6 +4,10 @@ Permite trocar um algoritmo mantendo o fluxo que o invoca. Carrinho delega o des
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Strategy quando o mesmo fluxo deve poder escolher entre várias formas de resolver uma etapa. Num checkout, o cálculo de frete pode usar retirada, entrega expressa ou entrega padrão. O checkout chama a estratégia selecionada de acordo com o pedido.
+
 ## Exemplos
 
 A estratégia de 10% reduz 100,00 para 90,00.

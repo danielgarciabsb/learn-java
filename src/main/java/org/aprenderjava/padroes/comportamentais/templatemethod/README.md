@@ -4,6 +4,10 @@ Fixa a sequência de um algoritmo e permite personalizar etapas. Relatorio defin
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Template Method quando várias implementações seguem uma sequência fixa de passos e algumas etapas variam. Uma rotina de importação pode sempre ler, validar e gravar dados nessa ordem. As subclasses de CSV e JSON implementam apenas a leitura específica de cada formato.
+
 ## Exemplos
 
 A saída de texto é Temas seguida de Java na linha seguinte.

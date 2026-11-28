@@ -4,6 +4,10 @@ Escreve e lê texto com Path, Files, buffers e charset explícito. Path descreve
 
 Files.readString e writeString chegaram no Java 11. ByteBuffer.slice(int, int) chegou no Java 13 e o padrão UTF-8 no 18 (JEP 400).
 
+## Para que serve
+
+Use `Path` e `Files` para ler configurações, importar CSVs, listar diretórios e gravar relatórios. Especificar UTF-8 ajuda a manter os acentos quando um arquivo passa entre sistemas. Use buffers quando precisar manipular os bytes diretamente, como ao ler um trecho de um cabeçalho binário.
+
 ## Exemplos
 
 O texto ação atravessa escrita e leitura em UTF-8. A vista de ByteBuffer extrai 2 e 3 de {1, 2, 3, 4}.

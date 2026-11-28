@@ -4,6 +4,10 @@ Centraliza o protocolo de interação entre participantes. Um Participante conhe
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Mediator quando vários componentes precisam reagir uns aos outros e as regras dessa interação devem ficar em um ponto só. Num formulário de reserva, o mediador pode atualizar os horários ao selecionar uma data e habilitar o botão depois que todos os campos obrigatórios forem preenchidos.
+
 ## Exemplos
 
 Ana envia Java a Bia usando a sala.

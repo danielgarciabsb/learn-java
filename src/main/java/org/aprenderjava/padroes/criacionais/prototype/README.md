@@ -4,6 +4,10 @@ Cria um objeto com base em um exemplar configurado. Um Roteiro conhece como copi
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Prototype quando criar uma configuração do zero custa trabalho ou quando já existe um exemplar adequado. Em um editor de apresentações, duplicar um slide permite reaproveitar sua composição e editar a cópia. O protótipo define como copiar os componentes que podem mudar.
+
 ## Exemplos
 
 O roteiro padrão contém fundamentos e a cópia recebe coleções.

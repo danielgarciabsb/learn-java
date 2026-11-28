@@ -4,6 +4,10 @@ Modela funções como valores com interfaces funcionais do Java 8. Uma lambda im
 
 Lambdas, referências a métodos e java.util.function chegaram no Java 8.
 
+## Para que serve
+
+Use lambdas para passar uma regra a um método, como filtrar produtos disponíveis ou escolher a ordem de uma lista. Quando a regra apenas chama um método existente, uma referência como `Produto::preco` deixa a operação explícita e pode ser reutilizada em um `Comparator`.
+
 ## Exemplos
 
 O predicado seleciona java e jdk. A referência String::length mede cada palavra e o pipeline produz java tem 4 e jdk tem 3.

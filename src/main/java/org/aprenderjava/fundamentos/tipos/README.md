@@ -2,6 +2,10 @@
 
 Demonstra como valores primitivos e referências se comportam. Uma declaração introduz um nome e seu tipo. A expressão new cria um objeto e chama seu construtor. Copiar uma referência faz duas variáveis apontarem para o mesmo objeto.
 
+## Para que serve
+
+Use tipos primitivos para valores simples, como a quantidade de itens de um carrinho. Use referências quando uma variável precisa apontar para um objeto com estado e comportamento. Por exemplo, `new Pedido()` cria um pedido, e duas variáveis que apontam para ele observam as mesmas alterações.
+
 ## Exemplos
 
 O exemplo copia um int, cria uma caixa com new, copia a referência e altera o objeto pela segunda variável.

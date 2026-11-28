@@ -2,6 +2,10 @@
 
 Inicia uma thread de plataforma e coopera com a interrupção. Runnable representa o trabalho. start cria um fluxo de execução separado. join aguarda sua conclusão e torna visíveis suas escritas ao chamador. InterruptedException sinaliza um pedido de interrupção.
 
+## Para que serve
+
+Use `Runnable` para descrever uma ação sem valor de retorno, e uma thread para executá-la fora do fluxo atual. Por exemplo, um processo em segundo plano pode consumir mensagens até receber um pedido de interrupção. O controle direto da `Thread` também é útil para aprender quem inicia, aguarda e interrompe o trabalho.
+
 ## Exemplos
 
 A tarefa executa em outra thread e a identifica como thread de plataforma.

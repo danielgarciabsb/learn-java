@@ -4,6 +4,10 @@ Fornece uma instância única de configuração por carregador de classes. Enum 
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Singleton quando existe uma razão concreta para compartilhar exatamente uma instância no escopo escolhido, como um catálogo de códigos fixos da aplicação. O padrão fornece acesso à mesma instância. Passar essa instância aos consumidores pelo construtor mantém a dependência visível.
+
 ## Exemplos
 
 Dois acessos a INSTANCIA produzem a mesma referência.

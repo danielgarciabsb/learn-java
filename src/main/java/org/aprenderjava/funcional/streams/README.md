@@ -4,6 +4,10 @@ Combina transformações preguiçosas, agrupamento e reduções. Operações int
 
 Streams, modo paralelo e Collectors chegaram no Java 8.
 
+## Para que serve
+
+Use streams para expressar um processamento em etapas, como filtrar pedidos pagos, extrair seus valores e somá-los. Os collectors ajudam a produzir resumos por grupo, como o total por cidade. Avalie paralelismo quando houver processamento suficiente, operações independentes e uma medição indicar benefício.
+
 ## Exemplos
 
 A soma paralela dos quadrados de 1 a 4 resulta em 30. O pipeline agrupa palavras em contagens pelo comprimento.

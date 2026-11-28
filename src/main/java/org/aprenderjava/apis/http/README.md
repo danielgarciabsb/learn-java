@@ -4,6 +4,10 @@ Envia requisições síncronas e assíncronas com HttpClient. HttpRequest descre
 
 HttpClient se tornou definitivo no Java 11. Os testes usam o fechamento de HttpClient disponível no JDK 21.
 
+## Para que serve
+
+Use `HttpClient` para consumir outro serviço por HTTP, como consultar uma transportadora pelo prazo de entrega. Configure prazos, examine o status da resposta e escolha uma chamada assíncrona quando puder avançar com outras tarefas enquanto a resposta chega.
+
 ## Exemplos
 
 O servidor local de teste devolve Java e status 200 para /curso.

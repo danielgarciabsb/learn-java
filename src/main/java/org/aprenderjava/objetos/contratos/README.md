@@ -2,6 +2,10 @@
 
 Modela chaves de valor, ordenação natural e cópia defensiva. Objetos iguais precisam ter o mesmo hashCode. A comparação deve ser coerente com equals quando o tipo é usado em conjuntos ordenados e conjuntos de hash.
 
+## Para que serve
+
+Use objetos de valor para representar dados comparados pelo conteúdo, como um código de produto. `equals` e `hashCode` sustentam operações de busca em coleções de hash, e `compareTo` define uma ordem natural, como produto e versão. Cópias defensivas protegem instantâneos, como a lista de itens de um pedido fechado.
+
 ## Exemplos
 
 Chaves equivalentes são reconhecidas por HashSet e TreeSet.

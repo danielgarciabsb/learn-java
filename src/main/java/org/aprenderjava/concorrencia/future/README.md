@@ -4,6 +4,10 @@ Envia uma tarefa para um executor e observa sucesso, falha, timeout e cancelamen
 
 Os executores e Future são anteriores ao Java 8. Future.resultNow e state chegaram no Java 19.
 
+## Para que serve
+
+Use `ExecutorService` quando um componente precisa enviar tarefas para execução e gerenciar o ciclo de vida do executor, como ao gerar relatórios em segundo plano. Um `Callable` representa um cálculo que devolve resultado, e o `Future` permite que o chamador consulte a conclusão, limite a espera ou solicite cancelamento.
+
 ## Exemplos
 
 A tarefa calcula 21, e uma segunda tarefa lança uma exceção que chega como causa de ExecutionException.

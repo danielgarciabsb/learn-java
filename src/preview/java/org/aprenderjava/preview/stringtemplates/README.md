@@ -4,6 +4,10 @@ Interpola expressões com STR. Uma expressão dentro de barra invertida e chaves
 
 Recurso experimental do JDK 21 (JEP 430). Ative o perfil Maven preview.
 
+## Para que serve
+
+String Templates foram uma experiência para compor texto legível com valores calculados no próprio template. Um exemplo de uso seria montar uma mensagem de diagnóstico com o identificador e o tempo de execução de uma tarefa. No perfil Java 21, é possível praticar sintaxe e ver como o processador recebe o texto e os valores dinâmicos.
+
 ## Exemplos
 
 Java e 21 produzem Tema: Java (21).

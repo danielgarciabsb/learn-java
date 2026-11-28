@@ -4,6 +4,10 @@ Salva o estado de um objeto para restaurá-lo posteriormente. O Editor produz um
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Memento para restaurar o estado anterior de um objeto sem expor como ele armazena os dados. Um editor pode guardar uma revisão antes de aplicar alterações a um documento e recuperá-la depois. O histórico guarda a revisão e o editor interpreta o conteúdo.
+
 ## Exemplos
 
 Depois de trocar Java por JVM, restaurar o snapshot recupera Java.

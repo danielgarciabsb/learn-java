@@ -4,6 +4,10 @@ Resolve e carrega dois módulos nomeados numa camada própria. module-info.java 
 
 O Java Platform Module System chegou no Java 9.
 
+## Para que serve
+
+Use módulos nomeados quando uma biblioteca precisa publicar sua API e manter os pacotes de implementação encapsulados. Uma biblioteca de relatórios pode exportar a interface pública e declarar as dependências com `requires`, deixando formatadores internos acessíveis apenas ao próprio módulo.
+
 ## Exemplos
 
 O módulo consumidor usa a API exportada da biblioteca e produz Tema: Java.

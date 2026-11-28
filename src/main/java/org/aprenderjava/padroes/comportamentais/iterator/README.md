@@ -4,6 +4,10 @@ Percorre uma coleção sem revelar sua forma de armazenamento. Temas implementa 
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Iterator para percorrer elementos de maneira uniforme, mesmo quando cada estrutura os armazena de um jeito diferente. Um leitor de catálogo pode entregar itens na ordem escolhida e preservar a posição de cada leitura, permitindo que dois consumidores percorram o catálogo independentemente.
+
 ## Exemplos
 
 O laço for-each visita Java e JVM na ordem cadastrada.

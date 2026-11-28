@@ -4,6 +4,10 @@ Separa a abstração de exibição do mecanismo de renderização. Cartao e Cart
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Bridge quando duas dimensões de um sistema precisam evoluir separadamente. Por exemplo, alertas informativos e urgentes podem ser enviados por e-mail ou SMS. Cada tipo de alerta cuida do conteúdo, e cada canal cuida do envio. A aplicação combina as duas escolhas ao montar o alerta.
+
 ## Exemplos
 
 O cartão simples usa renderização em texto, e o destacado combina com os dois renderizadores.

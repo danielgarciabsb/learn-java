@@ -4,6 +4,10 @@ Constrói uma configuração em etapas e valida a montagem no fim. O Montador gu
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Builder para montar um objeto com vários parâmetros opcionais ou escolhas que precisam ser validadas em conjunto. Um cliente HTTP, por exemplo, pode exigir um endereço e permitir configurar timeout, cabeçalhos e política de redirecionamento em etapas nomeadas antes de construir a configuração.
+
 ## Exemplos
 
 Uma consulta chamada cursos vem com limite 10 por padrão.

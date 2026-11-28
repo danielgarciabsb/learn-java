@@ -4,6 +4,10 @@ Compõe etapas assíncronas e trata falhas sem bloquear no meio do pipeline. the
 
 CompletableFuture chegou no Java 8. O exemplo de teste usa failedFuture, adicionado no Java 9.
 
+## Para que serve
+
+Use `CompletableFuture` quando o resultado passa por várias etapas ou depende de operações independentes. Um checkout pode consultar frete e disponibilidade em paralelo, juntar os resultados e então obter o prazo final. Cada etapa pode tratar suas falhas ou propagá-las ao chamador.
+
 ## Exemplos
 
 Duas tarefas de valores 8 e 13 são combinadas e produzem Java 21.

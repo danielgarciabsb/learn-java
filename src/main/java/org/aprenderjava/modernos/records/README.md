@@ -4,6 +4,10 @@ Modela valores transparentes e extrai uma referência tipada com instanceof. O r
 
 Records e pattern matching para instanceof se tornaram definitivos no Java 16.
 
+## Para que serve
+
+Use um `record` para dados que circulam juntos, como uma coordenada, o resultado de uma consulta ou um DTO. Use um padrão em `instanceof` quando receber um valor de tipo mais geral e precisar agir após reconhecer o seu tipo, como ao extrair os dados de um evento específico.
+
 ## Exemplos
 
 O record de Aula com tema Java e duração 20 gera o rótulo Java (20 min). Uma entrada de outro tipo é ignorada.

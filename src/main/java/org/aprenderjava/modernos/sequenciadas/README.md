@@ -4,6 +4,10 @@ Usa a mesma API para obter extremos e inverter a ordem de encontro. SequencedCol
 
 SequencedCollection, SequencedSet e SequencedMap chegaram no Java 21.
 
+## Para que serve
+
+Use coleções sequenciadas quando a ordem de encontro faz parte do comportamento, como no histórico de itens abertos recentemente. A mesma interface ajuda a ler o primeiro e o último item ou percorrer do mais recente para o mais antigo.
+
 ## Exemplos
 
 Uma lista Java, JVM tem Java como primeiro e JVM como último. O mapa sequenciado lê a chave final 21.

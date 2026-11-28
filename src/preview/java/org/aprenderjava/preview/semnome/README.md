@@ -4,6 +4,10 @@ Descarta dados com o identificador reservado sublinhado. Num record pattern, o s
 
 Recurso experimental do JDK 21 (JEP 443). Ative o perfil Maven preview.
 
+## Para que serve
+
+Use `_` quando uma estrutura contém dados que precisam ser reconhecidos como parte de um padrão, mas que a operação atual dispensa. Para mostrar apenas o título de um item, o padrão pode extrair o título e descartar os outros componentes. Isso deixa visível quais dados o código usa.
+
 ## Exemplos
 
 O padrão de Aula preserva o tema e ignora a duração.

@@ -2,6 +2,10 @@
 
 Explora promoção numérica, divisão, curto-circuito e autoboxing. A divisão inteira descarta a parte fracionária. && avalia o segundo operando somente quando necessário.
 
+## Para que serve
+
+Use operadores para calcular totais, combinar condições e converter resultados. Ao exibir a porcentagem de tarefas concluídas, por exemplo, promova os operandos antes da divisão para preservar a fração. O boxing aparece quando números são guardados em uma coleção como `List<Integer>`.
+
 ## Exemplos
 
 Os exemplos calculam 5 / 2 como 2, 5.0 / 2 como 2,5 e 5 % 2 como 1. O cast de 257 para byte resulta em 1.

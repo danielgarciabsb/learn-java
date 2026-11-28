@@ -4,6 +4,10 @@ Notifica assinantes quando o publicador emite um evento. Boletim guarda observad
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Observer quando uma mudança precisa avisar vários interessados de forma independente. Ao registrar a atualização de um produto, um publicador pode avisar o painel de estoque e o serviço de alertas. Cada assinante decide como reagir e pode cancelar sua inscrição.
+
 ## Exemplos
 
 Um observador recebe Java quando o boletim publica.

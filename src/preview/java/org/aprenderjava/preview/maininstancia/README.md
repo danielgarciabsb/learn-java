@@ -4,6 +4,10 @@ Demonstra duas formas de inicialização com o lançador do JDK. Uma classe nome
 
 JEP 445, primeira preview no JDK 21.
 
+## Para que serve
+
+Use um `main` de instância ou uma classe sem nome para explorar a inicialização de programas pequenos, como exemplos introdutórios de linha de comando. O programa pode começar com poucas declarações e, quando o `main` está em uma classe nomeada, acessar o estado da instância na qual o lançador o invoca.
+
 ## Exemplos
 
 O arquivo-fonte com classe sem nome imprime Java 21.

@@ -4,6 +4,10 @@ Deixa o compilador inferir o tipo estático a partir do inicializador. Var vale 
 
 A inferência local com var chegou no Java 10.
 
+## Para que serve
+
+Use `var` em variáveis locais quando o inicializador já comunica o tipo e a declaração ficaria longa, como na criação de um mapa com vários parâmetros genéricos. Um nome descritivo para a variável ajuda quando a expressão de inicialização é uma chamada de método.
+
 ## Exemplos
 
 Uma lista inferida de String contém io e nio.

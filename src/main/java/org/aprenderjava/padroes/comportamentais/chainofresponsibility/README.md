@@ -4,6 +4,10 @@ Encaminha uma solicitação por tratadores encadeados. Cada Tratador tenta respo
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Chain of Responsibility quando várias etapas podem responder à mesma solicitação e você quer definir a ordem das tentativas. Um pedido de suporte pode passar por triagem automática, suporte técnico e atendimento humano até que alguém consiga resolvê-lo.
+
 ## Exemplos
 
 Um pedido sobre acesso é respondido pelo suporte técnico.

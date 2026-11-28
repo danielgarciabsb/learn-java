@@ -4,6 +4,10 @@ Acrescenta operações a tipos diferentes usando duplo despacho. Aula e Question
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Visitor quando um conjunto de tipos é bem definido e você quer acrescentar operações que tratam cada tipo de maneira própria. Uma árvore de expressões pode receber um visitante para imprimir os nós e outro para avaliá-los. Cada nó encaminha a chamada ao método correspondente ao seu tipo.
+
 ## Exemplos
 
 O visitante de duração soma 10 minutos de aula e 6 minutos de questionário.

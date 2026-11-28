@@ -4,6 +4,10 @@ Cria coleções pequenas com List.of, Set.of e Map.of. Cada fábrica expressa os
 
 As fábricas of chegaram no Java 9 e as fábricas copyOf no 10.
 
+## Para que serve
+
+Use `List.of`, `Set.of` e `Map.of` para criar conjuntos pequenos de valores conhecidos, como formatos aceitos, opções de menu ou mapeamentos fixos. Use `List.copyOf` ao capturar a lista atual de dados que outra parte do programa ainda pode modificar.
+
 ## Exemplos
 
 O exemplo cria uma lista Java e JVM, um conjunto de versões e um mapa de nomes.

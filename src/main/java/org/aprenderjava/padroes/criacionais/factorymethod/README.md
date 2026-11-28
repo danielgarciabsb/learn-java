@@ -4,6 +4,10 @@ Delega a criação de um produto a subclasses de um criador. Notificador contém
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Factory Method quando uma classe define um fluxo comum e suas subclasses escolhem o objeto usado em uma etapa. Um exportador pode sempre ler dados, gravar e registrar o resultado, enquanto as subclasses fornecem um escritor de CSV ou de JSON.
+
 ## Exemplos
 
 O notificador de e-mail envia a mensagem e o criador registra o resultado.

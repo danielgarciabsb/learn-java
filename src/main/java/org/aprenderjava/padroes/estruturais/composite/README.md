@@ -4,6 +4,10 @@ Trata aulas e grupos de aulas através da mesma interface. Cada Aula devolve a p
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Composite para tratar elementos individuais e grupos com a mesma operação. Num explorador de arquivos, arquivos e pastas podem oferecer `tamanho()`. Um arquivo informa seu tamanho, e uma pasta agrega o tamanho dos filhos, inclusive de outras pastas.
+
 ## Exemplos
 
 Um grupo com aulas de 10 e 20 minutos dura 30.

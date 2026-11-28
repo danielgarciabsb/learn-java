@@ -4,6 +4,10 @@ Centraliza a seleção de um produto em uma operação. A função criar escolhe
 
 Este padrão é apresentado como complemento ao catálogo GoF.
 
+## Para que serve
+
+Use Simple Factory para centralizar a seleção de um produto a partir de um parâmetro, como a extensão de um arquivo. O chamador pede um importador para `csv` ou `json`, e a fábrica escolhe a implementação e trata os formatos desconhecidos.
+
 ## Exemplos
 
 O formato simples produz Java, e o formato colchetes produz [Java].

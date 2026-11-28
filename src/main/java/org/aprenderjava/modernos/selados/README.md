@@ -4,6 +4,10 @@ Modela um domínio com um conjunto controlado de implementações. Permits lista
 
 Tipos selados tornaram-se definitivos no Java 17.
 
+## Para que serve
+
+Use uma hierarquia selada quando você controla todas as variantes de um domínio, como pagamento aprovado, recusado ou pendente. Isso documenta quais estados o sistema representa e permite que um `switch` exaustivo ajude a localizar os pontos que precisam ser revistos ao acrescentar uma variante.
+
 ## Exemplos
 
 O resultado de uma importação pode ser Sucesso ou Falha, e a reflexão confirma exatamente os dois subtipos.

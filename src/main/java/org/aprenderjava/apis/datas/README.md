@@ -4,6 +4,10 @@ Trabalha com java.time e separa data civil, instante e fuso. LocalDate represent
 
 A API java.time chegou no Java 8.
 
+## Para que serve
+
+Use `LocalDate` para um prazo expresso como dia do calendário, `Instant` para registrar o momento de um evento e um fuso como `Europe/Lisbon` para apresentá-lo na hora local. Injetar um `Clock` ajuda a testar regras como o vencimento de uma assinatura sem depender do relógio real.
+
 ## Exemplos
 
 Em Lisboa, 2024-03-31T01:30:00Z corresponde a 02:30 no início do horário de verão.

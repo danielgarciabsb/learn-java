@@ -7,6 +7,10 @@ Spring MVC encaminha a requisição para o controller. O controller chama o mode
 - [Vista Thymeleaf](../../../../../../resources/templates/catalogo.html) renderiza a lista e os links de filtro.
 - [Testes com MockMvc](../../../../../../../../src/test/java/org/aprenderjava/padroes/complementares/mvc/CatalogoMvcTest.java) verificam o modelo, o HTML e os erros.
 
+## Para que serve
+
+Use MVC em aplicações que recebem requisições e apresentam dados em uma interface. Num catálogo de produtos, o controller recebe o filtro da URL, o modelo fornece os dados e aplica as regras de seleção, e a vista renderiza a lista. Mudanças no HTML ficam concentradas na vista.
+
 ## Exemplos
 
 `GET /mvc` mostra os quatro assuntos. `GET /mvc?categoria=java` mostra os dois assuntos de Java, e `GET /mvc?categoria=padroes` mostra Builder e Strategy. Uma categoria desconhecida ou vazia retorna HTTP 400.

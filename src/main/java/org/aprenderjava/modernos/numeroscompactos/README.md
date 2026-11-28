@@ -4,6 +4,10 @@ Usa NumberFormat para apresentar magnitudes em um locale conhecido. A forma comp
 
 A formatação compacta foi incluída no Java 12.
 
+## Para que serve
+
+Use formatação compacta em espaços reduzidos, como cartões de um painel que mostram milhares de visitas. Se o usuário precisar comparar valores exatos ou exportar os dados, mantenha o número original disponível para essa operação.
+
 ## Exemplos
 
 Em inglês dos EUA, 1500 com uma casa decimal aparece como 1.5K.

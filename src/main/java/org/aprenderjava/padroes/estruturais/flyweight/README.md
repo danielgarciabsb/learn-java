@@ -4,6 +4,10 @@ Compartilha o estado intrínseco de vários objetos leves. Um Glifo contém o ca
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Flyweight quando muitos objetos repetem os mesmos dados e essa repetição tem um custo relevante de memória. Num mapa com milhares de marcadores, os marcadores de um mesmo tipo podem compartilhar o ícone e o estilo, enquanto cada marcador mantém sua própria coordenada.
+
 ## Exemplos
 
 Duas ocorrências de J compartilham a mesma instância.

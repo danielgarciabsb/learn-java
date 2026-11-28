@@ -2,6 +2,10 @@
 
 Define tipos parametrizados e separa quem produz dados de quem os recebe. Uma lista de Integer não é uma lista de Number. Usamos extends para ler valores de um subtipo e super para escrever em um destino que aceita um supertipo.
 
+## Para que serve
+
+Use generics para escrever estruturas e operações reaproveitáveis com verificação de tipos em compilação. Um `Repositorio<Pedido>` pode compartilhar a mesma interface que um `Repositorio<Cliente>`. Limites com `extends` e `super` são úteis quando um método precisa aceitar fontes e destinos relacionados, como ler inteiros e copiá-los para uma lista de números.
+
 ## Exemplos
 
 Soma 2, 3 e 4, e copia uma lista de Integer para uma lista de Number.

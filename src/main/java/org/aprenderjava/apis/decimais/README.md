@@ -2,6 +2,10 @@
 
 Representa cálculos decimais com precisão controlada. Construa valores a partir de String e escolha o arredondamento para divisões. A escala representa quantas casas são mantidas.
 
+## Para que serve
+
+Use `BigDecimal` quando a quantidade de casas e a regra de arredondamento importam, como em impostos, preços e parcelas. Defina o momento de arredondar segundo a regra do negócio. Ao dividir um pagamento em parcelas, verifique também como distribuir o resto para preservar o total.
+
 ## Exemplos
 
 0.10 + 0.20 resulta em 0.30 e 1.0 e 1.00 ocupam a mesma posição na ordenação.

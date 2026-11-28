@@ -4,6 +4,10 @@ Aloca memória local em uma arena e acessa o segmento com um layout. Arena contr
 
 Recurso experimental do JDK 21 (JEP 442). Ative o perfil Maven preview.
 
+## Para que serve
+
+Use a API de memória estrangeira quando precisar trabalhar com blocos de memória fora do heap, como ler dados binários que seguem o layout de uma estrutura usada por código nativo. Defina o layout de cada campo e escolha uma arena que cubra o período em que o segmento será lido ou escrito.
+
 ## Exemplos
 
 Uma célula JAVA_INT armazena e devolve 21.

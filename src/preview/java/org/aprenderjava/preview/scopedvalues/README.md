@@ -4,6 +4,10 @@ Disponibiliza contexto dentro de uma vinculação delimitada. Uma vinculação a
 
 Recurso experimental do JDK 21 (JEP 446). Ative o perfil Maven preview.
 
+## Para que serve
+
+Use `ScopedValue` para disponibilizar contexto somente durante um trecho de execução. Por exemplo, o código que atende uma requisição pode vincular um identificador de rastreamento, e métodos chamados dentro desse escopo podem usá-lo nos logs. Ao sair do escopo, a vinculação anterior é restaurada.
+
 ## Exemplos
 
 O valor Java fica acessível dentro do escopo e a chave volta a ficar desvinculada ao fim.

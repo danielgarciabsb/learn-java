@@ -2,6 +2,10 @@
 
 Compila padrões e usa grupos para extrair ou validar texto. Pattern pode ser reutilizado. Cada Matcher mantém a posição de busca e os grupos do último resultado.
 
+## Para que serve
+
+Use expressões regulares para reconhecer formatos de texto, como localizar códigos de pedido em um log ou verificar a estrutura de um número de protocolo. Grupos de captura permitem extrair somente a parte de interesse, como o ano embutido em um identificador.
+
 ## Exemplos
 
 A busca em JAVA-21 e JVM-17 retorna os identificadores 21 e 17.

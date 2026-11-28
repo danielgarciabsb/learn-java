@@ -4,6 +4,10 @@ Representa uma gramática pequena como árvore de expressões. Literal e Variave
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Interpreter quando o domínio precisa avaliar expressões de uma linguagem pequena, como regras de filtro com `E`, `OU` e comparações. Cada parte da expressão vira um objeto. A expressão inteira pode então ser aplicada a vários registros, cada um com seus respectivos valores.
+
 ## Exemplos
 
 A expressão 2 + x, com x igual a 3, produz 5.

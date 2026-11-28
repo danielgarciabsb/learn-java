@@ -4,6 +4,10 @@ Representa a ausência de um resultado de forma explícita. Optional.ofNullable 
 
 Optional está disponível desde Java 8.
 
+## Para que serve
+
+Use `Optional` no retorno de operações em que a ausência é um resultado esperado, como procurar um cliente por código. O chamador pode transformar o valor se ele existir, calcular uma alternativa quando estiver ausente ou lançar uma exceção apropriada no ponto em que o valor passa a ser obrigatório.
+
 ## Exemplos
 
 A busca pelo nome Java entrega JAVA e nomes vazios ou ausentes são tratados como ausência.

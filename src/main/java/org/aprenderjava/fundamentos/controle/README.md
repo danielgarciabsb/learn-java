@@ -2,6 +2,10 @@
 
 Usa if, switch, for, while e do-while para dirigir a execução. If decide com uma condição booleana. Um do-while executa seu corpo ao menos uma vez.
 
+## Para que serve
+
+Use condicionais para escolher uma ação, como aprovar um pedido dentro do limite de crédito. Use `for` para percorrer uma coleção ou um intervalo conhecido, `while` para continuar até um evento e `do-while` para executar pelo menos uma tentativa, como mostrar um menu interativo.
+
 ## Exemplos
 
 O exemplo classifica uma nota, indica um dia pelo switch e compara os três tipos de laço.

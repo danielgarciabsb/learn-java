@@ -4,6 +4,10 @@ Simplifica uma operação que depende de vários subsistemas. Balcao é a fachad
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Facade para oferecer uma operação simples que coordena vários subsistemas. Uma tela pode chamar `publicarRelatorio()` e a fachada cuidar de gerar o PDF, armazenar o arquivo e registrar a publicação. Quando a mesma operação é chamada de outro lugar, a sequência de passos continua sendo definida em um único ponto.
+
 ## Exemplos
 
 O pedido do livro tem valor 30 e entrega agendada.

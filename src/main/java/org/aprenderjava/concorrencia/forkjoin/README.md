@@ -2,6 +2,10 @@
 
 Divide uma tarefa recursivamente e combina resultados em um pool próprio. RecursiveTask permite dividir o trabalho em subproblemas. Faça fork de um ramo, processe o outro e use join para combinar. A granularidade determina quando calcular diretamente.
 
+## Para que serve
+
+Use Fork/Join para trabalho de CPU que divide a entrada em partes independentes e depois combina os resultados, como calcular estatísticas sobre um grande conjunto de números. Um limite mínimo de trabalho por tarefa ajuda a manter o custo da divisão sob controle.
+
 ## Exemplos
 
 A soma de 1, 2, 3 e 4 é 10.

@@ -2,6 +2,10 @@
 
 Demonstra sobrecarga, parâmetros, escopo local e membros de instância e estáticos. Métodos sobrecarregados têm listas de parâmetros distintas. Java passa argumentos por valor, inclusive quando copia uma referência. Uma variável final é atribuída uma vez.
 
+## Para que serve
+
+Use métodos para dar nome a operações como `calcularFrete` e reutilizá-las. A sobrecarga oferece a mesma operação para entradas diferentes. Use membros `static` quando a operação independe do estado de um objeto, e `final` para impedir a reatribuição de uma variável, como um limite configurado.
+
 ## Exemplos
 
 Os exemplos sobrecarregam descrever para int e String e mostram o parâmetro primitivo com escopo local.

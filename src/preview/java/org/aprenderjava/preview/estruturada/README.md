@@ -4,6 +4,10 @@ Agrupa subtarefas sob um escopo com política comum de falha. ShutdownOnFailure 
 
 Recurso experimental do JDK 21 (JEP 453). Ative o perfil Maven preview.
 
+## Para que serve
+
+Use concorrência estruturada quando várias subtarefas formam uma única operação com prazo e política de falha comuns. Para montar a página de um pedido, um escopo pode consultar os itens e o envio em paralelo. Se uma etapa indispensável falhar, a política do escopo pode cancelar o trabalho irmão e propagar a falha ao chamador.
+
 ## Exemplos
 
 Duas subtarefas calculam 8 e 13. O escopo entrega 21.

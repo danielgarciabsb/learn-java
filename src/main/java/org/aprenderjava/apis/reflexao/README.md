@@ -2,6 +2,10 @@
 
 Inspeciona um tipo e lê metadados em tempo de execução. O objeto Class descreve o tipo. Uma anotação com RetentionPolicy.RUNTIME fica disponível para reflexão. O exemplo inspeciona métodos que a classe declarou explicitamente.
 
+## Para que serve
+
+Use anotações para declarar informações que uma ferramenta ou framework pode interpretar, como indicar que um método deve ser descoberto como teste. A reflexão permite consultar esses metadados em execução quando os tipos não são conhecidos antecipadamente.
+
 ## Exemplos
 
 O tipo Curso tem a anotação Tema com valor Java.

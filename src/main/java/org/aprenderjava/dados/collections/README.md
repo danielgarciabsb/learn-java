@@ -2,6 +2,10 @@
 
 Compara estruturas que representam ordenação, unicidade, associação e prioridade. ArrayList oferece acesso por índice e LinkedHashSet mantém a ordem de inserção. Map associa chaves a valores. ArrayDeque serve como fila ou pilha. PriorityQueue mantém um heap com o menor elemento na cabeça.
 
+## Para que serve
+
+Use `List` para manter itens em sequência, `Set` para eliminar duplicatas e `Map` para pesquisar por uma chave. Uma fila FIFO atende tarefas por ordem de chegada, uma `Deque` permite trabalhar nas duas pontas e uma `PriorityQueue` seleciona primeiro o item de maior prioridade na ordem definida, como a próxima entrega pelo prazo.
+
 ## Exemplos
 
 A lista permite duplicatas, o conjunto as remove, a fila retira primeiro o mais antigo e a pilha retira o último. O heap retorna 1 antes de 3.

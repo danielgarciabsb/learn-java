@@ -4,6 +4,10 @@ Representa strings multilinha com delimitadores de três aspas. A indentação i
 
 Text blocks e String.formatted tornaram-se disponíveis de forma definitiva no Java 15.
 
+## Para que serve
+
+Use text blocks para escrever conteúdo multilinha diretamente no código, como SQL estático, JSON de teste ou mensagens formatadas. A estrutura do texto fica visível no editor. Ao escrever SQL com valores vindos do usuário, passe esses valores por parâmetros na execução.
+
 ## Exemplos
 
 O bloco contém Java, depois uma linha com dois espaços seguida de JVM e uma quebra final.

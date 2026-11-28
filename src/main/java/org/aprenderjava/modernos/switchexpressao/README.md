@@ -4,6 +4,10 @@ Transforma uma seleção em um valor com switch. Casos com seta executam somente
 
 Switch expressão foi preview no Java 12 e 13 e tornou-se definitivo no 14.
 
+## Para que serve
+
+Use uma expressão `switch` quando cada caso produz um valor, como converter um estado de pedido em um rótulo. Um bloco com `yield` permite fazer um cálculo intermediário antes de devolver o valor do caso.
+
 ## Exemplos
 
 O modo curto resulta em Java e o longo resulta em Linguagem Java.

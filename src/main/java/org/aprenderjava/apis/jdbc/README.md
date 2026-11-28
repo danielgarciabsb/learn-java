@@ -2,6 +2,10 @@
 
 Executa SQL parametrizado e agrupa alterações em uma transação JDBC. PreparedStatement mantém os dados separados do SQL. ResultSet fornece um cursor. Em uma conexão com autocommit, desative-o para executar várias operações como uma unidade.
 
+## Para que serve
+
+Use JDBC quando quiser enviar SQL diretamente ao banco, como gerar um relatório ou gravar dados de uma importação. Passe valores ao `PreparedStatement` por parâmetros. Use transações quando as alterações precisam ser confirmadas juntas, como gravar um pedido e os seus itens.
+
 ## Exemplos
 
 O teste insere e encontra o tema Java em H2 em memória.

@@ -4,6 +4,10 @@ Controla o acesso a um objeto mantendo a mesma interface. DocumentoProtegido imp
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Proxy para intermediar o acesso a um objeto pela mesma interface. Um visualizador pode apresentar uma imagem no documento e usar um proxy que só carrega o arquivo quando a imagem precisa ser exibida. A criação tardia fica encapsulada na camada que controla o acesso.
+
 ## Exemplos
 
 O usuário leitor obtém o conteúdo Java.

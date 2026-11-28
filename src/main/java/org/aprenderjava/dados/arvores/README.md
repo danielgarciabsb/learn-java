@@ -2,6 +2,10 @@
 
 Insere valores e percorre uma árvore binária de busca. Cada nó guarda valores menores à esquerda e maiores à direita. O percurso em ordem visita esquerda, raiz e direita. Uma árvore sem balanceamento pode degenerar e ter altura O(n).
 
+## Para que serve
+
+Uma árvore de busca é útil quando você precisa consultar valores e também percorrê-los em ordem, como localizar horários e listar os que caem em um intervalo. Em aplicações que exigem essa propriedade com frequência, `TreeMap` e `TreeSet` oferecem estruturas ordenadas prontas para uso.
+
 ## Exemplos
 
 Inserir 3, 1, 4 e 2 produz o percurso 1, 2, 3, 4.

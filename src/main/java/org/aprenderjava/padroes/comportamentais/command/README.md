@@ -4,6 +4,10 @@ Encapsula uma ação e seus argumentos como objeto. AdicionarTexto é um comando
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Command quando uma ação precisa ser representada como dado para entrar em uma fila, ter histórico ou poder ser desfeita. Um editor pode transformar cada clique de formatação em um comando que guarda o documento, o trecho selecionado e as informações necessárias para desfazer a mudança.
+
 ## Exemplos
 
 O comando acrescenta Java. O resultado pertence ao editor.

@@ -4,6 +4,10 @@ Adapta uma interface existente a um contrato esperado pelo cliente. O serviço l
 
 Este padrão faz parte dos 23 padrões do catálogo GoF.
 
+## Para que serve
+
+Use Adapter para encaixar um componente existente em uma interface que seus clientes já esperam. Um serviço que recebe `BigDecimal` em reais pode usar um adaptador para chamar um provedor que recebe centavos inteiros. A conversão fica num ponto só, junto da integração.
+
 ## Exemplos
 
 A distância 1,5 km chega ao serviço como 1500 m.

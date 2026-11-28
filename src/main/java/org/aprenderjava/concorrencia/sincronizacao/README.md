@@ -2,6 +2,10 @@
 
 Compara interleavings, monitores, atomics, volatile e atualização atômica de mapas. Um incremento envolve leitura, cálculo e escrita. Duas tarefas podem perder atualizações. synchronized usa o mesmo monitor para exclusão mútua e visibilidade. AtomicInteger concentra o incremento em uma operação atômica. volatile publica alterações da variável, mas não torna ++ atômico.
 
+## Para que serve
+
+Use sincronização quando várias threads acessam dados compartilhados e uma atualização precisa preservar uma regra, como aumentar um contador sem perder incrementos. Atomics atendem operações simples sobre um valor, bloqueios protegem operações compostas e `volatile` ajuda a publicar sinais como o pedido de encerramento.
+
 ## Exemplos
 
 Duas tarefas leem 0 antes de escrever e o contador inseguro termina em 1. As versões protegidas chegam a 2.
