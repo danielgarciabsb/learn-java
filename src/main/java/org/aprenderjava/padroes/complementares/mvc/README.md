@@ -1,25 +1,32 @@
 # Model–View–Controller
 
-Spring MVC encaminha a requisição para o controller. O controller chama o modelo, escreve a lista no atributo `assuntos` e escolhe a vista `catalogo`. Thymeleaf lê o atributo e renderiza os itens no servidor.
-
-- [Modelo](Catalogo.java) contém os assuntos e as regras de seleção.
-- [Controller](CatalogoController.java) transforma a categoria da requisição em uma consulta ao modelo.
-- [Vista Thymeleaf](../../../../../../resources/templates/catalogo.html) renderiza a lista e os links de filtro.
-- [Testes com MockMvc](../../../../../../../../src/test/java/org/aprenderjava/padroes/complementares/mvc/CatalogoMvcTest.java) verificam o modelo, o HTML e os erros.
+MVC separa uma aplicação em três responsabilidades. O **Model** cuida dos dados e das regras, a **View** cuida da apresentação e o **Controller** coordena a resposta às ações do usuário.
 
 ## Para que serve
 
-Use MVC em aplicações que recebem requisições e apresentam dados em uma interface. Num catálogo de produtos, o controller recebe o filtro da URL, o modelo fornece os dados e aplica as regras de seleção, e a vista renderiza a lista. Mudanças no HTML ficam concentradas na vista.
+Use MVC quando a mesma regra de negócio pode atender diferentes telas ou quando os dados e a apresentação mudam em ritmos diferentes. A seleção de produtos de um catálogo, por exemplo, pode ser reaproveitada em uma página de resultados e em uma lista de sugestões. Cada vista organiza a apresentação para o seu contexto.
 
 ## Como funciona
 
-O Spring MVC encaminha o `GET /mvc` ao método anotado com `@GetMapping`. O controller consulta o catálogo e adiciona os resultados ao `Model` com a chave `assuntos`. O nome `catalogo` resolve o template Thymeleaf, que itera sobre o atributo para escrever o HTML devolvido na resposta.
+### M — Model (Modelo)
+
+Representa os dados e as regras do domínio. Neste exemplo, `Catalogo` mantém a lista de assuntos e decide quais pertencem à categoria solicitada. Uma categoria desconhecida resulta em `IllegalArgumentException`. [Modelo do catálogo](Catalogo.java)
+
+### V — View (Vista)
+
+Define como os dados são apresentados ao usuário. No exemplo, o template Thymeleaf `catalogo.html` lê o atributo `assuntos`, gera um item HTML para cada assunto e renderiza os links de filtro. [Vista do catálogo](../../../../../../resources/templates/catalogo.html)
+
+### C — Controller (Controlador)
+
+Recebe a entrada do usuário, chama o modelo e escolhe como devolver a resposta. No exemplo, `CatalogoController` lê o parâmetro `categoria` da URL, chama `Catalogo.listar(categoria)` e retorna o nome da vista `catalogo`. Ele também traduz uma categoria inválida em HTTP 400. [Controller do catálogo](CatalogoController.java)
+
+O parâmetro `Model` do Spring é o objeto usado pelo controller para levar atributos à vista. Neste capítulo, ele transporta a lista com a chave `assuntos`. A classe `Catalogo` representa o modelo do domínio e contém a regra de filtragem.
 
 ## Exemplos
 
 `GET /mvc` mostra os quatro assuntos. `GET /mvc?categoria=java` mostra os dois assuntos de Java, e `GET /mvc?categoria=padroes` mostra Builder e Strategy. Uma categoria desconhecida ou vazia retorna HTTP 400.
 
-**Atenção.** A vista apresenta os dados. A regra que decide o que entra na lista pertence ao modelo.
+Ao receber `GET /mvc?categoria=java`, o controller repassa `java` ao modelo. O modelo devolve os dois assuntos selecionados, o controller coloca essa lista no atributo `assuntos` e a vista gera o HTML. Os testes conferem os atributos entregues à vista, o HTML e os erros. [Testes com MockMvc](../../../../../../../../src/test/java/org/aprenderjava/padroes/complementares/mvc/CatalogoMvcTest.java)
 
 ```bash
 ./mvnw -Dtest=CatalogoMvcTest test
