@@ -1,0 +1,24 @@
+# Controle de fluxo
+
+Usa if, switch, for, while e do-while para dirigir a execução. If decide com uma condição booleana. Um do-while executa seu corpo ao menos uma vez.
+
+## Exemplos
+
+O exemplo classifica uma nota, indica um dia pelo switch e compara os três tipos de laço.
+
+**Atenção.** No switch clássico, use break para evitar a execução do próximo caso.
+
+- [Código dos exemplos](FluxoDeControle.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/fundamentos/controle/FluxoDeControleTest.java)
+
+```bash
+./mvnw -Dtest=FluxoDeControleTest test
+```
+
+## Exercício
+
+Some os ímpares positivos até um limite inclusivo.
+
+Resultado esperado. O limite 7 resulta em 16 e o limite zero em 0.
+
+[Solução em `somarImpares`](FluxoDeControle.java#L77) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/fundamentos/controle/FluxoDeControleTest.java#L27)

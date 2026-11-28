@@ -1,0 +1,26 @@
+# Records e pattern matching com instanceof
+
+Modela valores transparentes e extrai uma referência tipada com instanceof. O record fornece acessores, equals, hashCode e toString a partir dos componentes. A variável de padrão fica disponível onde o compilador sabe que o teste teve sucesso.
+
+Records e pattern matching para instanceof se tornaram definitivos no Java 16.
+
+## Exemplos
+
+O record de Aula com tema Java e duração 20 gera o rótulo Java (20 min). Uma entrada de outro tipo é ignorada.
+
+**Atenção.** Um record é superficialmente imutável. Se um componente for uma coleção mutável, aplique cópia defensiva.
+
+- [Código dos exemplos](RegistrosETipos.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/modernos/records/RegistrosETiposTest.java)
+
+```bash
+./mvnw -Dtest=RegistrosETiposTest test
+```
+
+## Exercício
+
+Valide que uma aula tem duração positiva utilizando um construtor compacto.
+
+Resultado esperado. Duração zero lança IllegalArgumentException e dois registros equivalentes são iguais.
+
+[Solução em `Aula`](RegistrosETipos.java#L30) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/modernos/records/RegistrosETiposTest.java#L22)

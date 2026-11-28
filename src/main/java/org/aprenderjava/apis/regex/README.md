@@ -1,0 +1,24 @@
+# Expressões regulares
+
+Compila padrões e usa grupos para extrair ou validar texto. Pattern pode ser reutilizado. Cada Matcher mantém a posição de busca e os grupos do último resultado.
+
+## Exemplos
+
+A busca em JAVA-21 e JVM-17 retorna os identificadores 21 e 17.
+
+**Atenção.** matches exige correspondência da entrada inteira. find pode localizar uma correspondência parcial.
+
+- [Código dos exemplos](ExpressoesRegulares.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/apis/regex/ExpressoesRegularesTest.java)
+
+```bash
+./mvnw -Dtest=ExpressoesRegularesTest test
+```
+
+## Exercício
+
+Valide um código que contém letras maiúsculas, hífen e dígitos.
+
+Resultado esperado. JAVA-21 é válido; o mesmo código precedido de texto é inválido.
+
+[Solução em `codigoValido`](ExpressoesRegulares.java#L36) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/apis/regex/ExpressoesRegularesTest.java#L22)

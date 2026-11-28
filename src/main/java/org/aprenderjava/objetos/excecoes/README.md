@@ -1,0 +1,24 @@
+# Exceções e recursos
+
+Usa exceções para distinguir conteúdo inválido de falhas de I/O. IOException exige tratamento ou declaração. IllegalArgumentException é unchecked. O try-with-resources fecha o recurso, inclusive na presença de exceções.
+
+## Exemplos
+
+Um BufferedReader lê 21 e sempre é fechado. O texto abc gera DadoInvalido com NumberFormatException como causa.
+
+**Atenção.** Quando o corpo e o fechamento falham, a exceção do fechamento é suprimida pela principal.
+
+- [Código dos exemplos](TratamentoDeExcecoes.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/objetos/excecoes/TratamentoDeExcecoesTest.java)
+
+```bash
+./mvnw -Dtest=TratamentoDeExcecoesTest test
+```
+
+## Exercício
+
+Capture uma exceção que sai do corpo do try junto com a falha de close.
+
+Resultado esperado. A mensagem principal é leitura e a suprimida é fechamento.
+
+[Solução em `mostrarErrosSuprimidos`](TratamentoDeExcecoes.java#L38) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/objetos/excecoes/TratamentoDeExcecoesTest.java#L34)

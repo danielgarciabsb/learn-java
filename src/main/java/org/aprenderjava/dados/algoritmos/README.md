@@ -1,0 +1,24 @@
+# Busca e ordenação
+
+Contrasta busca linear, busca binária e merge sort. A busca linear funciona em O(n). A binária elimina metade do intervalo a cada comparação e custa O(log n) em um array ordenado. Merge sort divide, ordena e intercala em O(n log n), usando memória auxiliar O(n).
+
+## Exemplos
+
+Ambas as buscas encontram 5 no índice 2 de {1, 3, 5} e retornam −1 quando não há correspondência.
+
+**Atenção.** Busca binária exige que a ordem da entrada seja compatível com a comparação usada.
+
+- [Código dos exemplos](BuscaEOrdenacao.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/dados/algoritmos/BuscaEOrdenacaoTest.java)
+
+```bash
+./mvnw -Dtest=BuscaEOrdenacaoTest test
+```
+
+## Exercício
+
+Implemente merge sort sem alterar o array recebido.
+
+Resultado esperado. {4, 1, 4, -2} resulta em {-2, 1, 4, 4} e a entrada permanece intacta.
+
+[Solução em `mergeSort`](BuscaEOrdenacao.java#L55) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/dados/algoritmos/BuscaEOrdenacaoTest.java#L23)

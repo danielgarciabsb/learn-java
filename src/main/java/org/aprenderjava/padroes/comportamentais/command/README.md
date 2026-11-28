@@ -1,0 +1,26 @@
+# Command
+
+Encapsula uma ação e seus argumentos como objeto. AdicionarTexto é um comando que conhece o editor e o fragmento. O Teclado é o invocador e chama executar e desfazer sem conhecer a edição.
+
+Este padrão faz parte dos 23 padrões do catálogo GoF.
+
+## Exemplos
+
+O comando acrescenta Java. O resultado pertence ao editor.
+
+**Atenção.** Para desfazer corretamente, registre a ordem real de execução e guarde o estado necessário.
+
+- [Código dos exemplos](Command.java)
+- [Testes do capítulo](../../../../../../../../src/test/java/org/aprenderjava/padroes/comportamentais/command/CommandTest.java)
+
+```bash
+./mvnw -Dtest=CommandTest test
+```
+
+## Exercício
+
+Execute dois comandos e desfaça o último.
+
+Resultado esperado. Após Java seguido de espaço e 21, o desfazer deixa Java.
+
+[Solução em `desfazerEdicao`](Command.java#L28) · [Teste do exercício](../../../../../../../../src/test/java/org/aprenderjava/padroes/comportamentais/command/CommandTest.java#L19)

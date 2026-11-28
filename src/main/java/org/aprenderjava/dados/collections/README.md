@@ -1,0 +1,24 @@
+# List, Set, Map, Queue, Deque e heap
+
+Compara estruturas que representam ordenação, unicidade, associação e prioridade. ArrayList oferece acesso por índice e LinkedHashSet mantém a ordem de inserção. Map associa chaves a valores. ArrayDeque serve como fila ou pilha. PriorityQueue mantém um heap com o menor elemento na cabeça.
+
+## Exemplos
+
+A lista permite duplicatas, o conjunto as remove, a fila retira primeiro o mais antigo e a pilha retira o último. O heap retorna 1 antes de 3.
+
+**Atenção.** A iteração sobre PriorityQueue não fornece ordem global de prioridade. Extraia com poll para visitar em ordem.
+
+- [Código dos exemplos](Colecoes.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/dados/collections/ColecoesTest.java)
+
+```bash
+./mvnw -Dtest=ColecoesTest test
+```
+
+## Exercício
+
+Conte a frequência de cada palavra preservando a ordem da primeira ocorrência.
+
+Resultado esperado. java, testes, java produz java=2 e testes=1 nessa ordem.
+
+[Solução em `frequencias`](Colecoes.java#L43) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/dados/collections/ColecoesTest.java#L23)

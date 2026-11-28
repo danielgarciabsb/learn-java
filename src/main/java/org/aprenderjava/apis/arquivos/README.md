@@ -1,0 +1,26 @@
+# I/O, NIO e codificação
+
+Escreve e lê texto com Path, Files, buffers e charset explícito. Path descreve a localização, Files fornece operações e BufferedReader pode ler linha a linha. asReadOnlyBuffer protege contra escrita através daquela vista. O charset padrão do JDK passou a UTF-8 no Java 18.
+
+Files.readString e writeString chegaram no Java 11. ByteBuffer.slice(int, int) chegou no Java 13 e o padrão UTF-8 no 18 (JEP 400).
+
+## Exemplos
+
+O texto ação atravessa escrita e leitura em UTF-8. A vista de ByteBuffer extrai 2 e 3 de {1, 2, 3, 4}.
+
+**Atenção.** A vista de um buffer compartilha os bytes; proteger a vista contra escrita não torna os bytes originais imutáveis.
+
+- [Código dos exemplos](ArquivosECodificacao.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/apis/arquivos/ArquivosECodificacaoTest.java)
+
+```bash
+./mvnw -Dtest=ArquivosECodificacaoTest test
+```
+
+## Exercício
+
+Leia a primeira linha não vazia de um arquivo com try-with-resources.
+
+Resultado esperado. Para uma primeira linha vazia seguida de Java, devolva Java. Para arquivo vazio, devolva Optional.empty().
+
+[Solução em `primeiraLinhaUtil`](ArquivosECodificacao.java#L59) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/apis/arquivos/ArquivosECodificacaoTest.java#L30)

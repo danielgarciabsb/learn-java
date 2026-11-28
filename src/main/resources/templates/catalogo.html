@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catálogo de assuntos</title>
+    <style>
+        body { margin: 0; color: #172333; background: #f6f8fb; font: 1.125rem/1.6 system-ui, sans-serif; }
+        main { max-width: 42rem; margin: 4rem auto; padding: 0 1.5rem; }
+        h1 { color: #142445; line-height: 1.2; }
+        nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+        a { color: #1d4d8d; text-underline-offset: .2em; }
+        ul { margin-top: 2rem; padding: 0; list-style: none; }
+        li { padding: .7rem .25rem; border-bottom: 1px solid #d5dfed; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Catálogo de assuntos</h1>
+    <nav aria-label="Categorias">
+        <a th:href="@{/mvc}">Todos</a>
+        <a th:href="@{/mvc(categoria='java')}">Java</a>
+        <a th:href="@{/mvc(categoria='padroes')}">Padrões</a>
+    </nav>
+    <ul>
+        <li th:each="assunto : ${assuntos}" th:text="${assunto.nome}"></li>
+    </ul>
+</main>
+</body>
+</html>

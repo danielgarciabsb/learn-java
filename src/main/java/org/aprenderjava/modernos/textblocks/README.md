@@ -1,0 +1,26 @@
+# Text blocks
+
+Representa strings multilinha com delimitadores de três aspas. A indentação incidental é removida pelo compilador. Onde as aspas de fechamento ficam determina a margem e se o texto termina em quebra de linha.
+
+Text blocks e String.formatted tornaram-se disponíveis de forma definitiva no Java 15.
+
+## Exemplos
+
+O bloco contém Java, depois uma linha com dois espaços seguida de JVM e uma quebra final.
+
+**Atenção.** Text blocks continuam sendo String. Use formatted ou outro mecanismo quando houver parâmetros.
+
+- [Código dos exemplos](BlocosDeTexto.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/modernos/textblocks/BlocosDeTextoTest.java)
+
+```bash
+./mvnw -Dtest=BlocosDeTextoTest test
+```
+
+## Exercício
+
+Preencha um bloco multilinha com o nome de um tema.
+
+Resultado esperado. O texto contém a linha Tema: Java, a linha Exercício e uma quebra final.
+
+[Solução em `cartaz`](BlocosDeTexto.java#L27) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/modernos/textblocks/BlocosDeTextoTest.java#L19)

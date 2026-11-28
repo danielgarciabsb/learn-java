@@ -1,0 +1,26 @@
+# Inferência local com var
+
+Deixa o compilador inferir o tipo estático a partir do inicializador. Var vale para variáveis locais com inicializador e pode ser usado em laços. O tipo inferido continua fixo e sujeito às mesmas verificações.
+
+A inferência local com var chegou no Java 10.
+
+## Exemplos
+
+Uma lista inferida de String contém io e nio.
+
+**Atenção.** Var sem inicializador ou inicializado somente com null não informa um tipo. new ArrayList<>() sem contexto infere ArrayList<Object>.
+
+- [Código dos exemplos](InferenciaLocal.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/modernos/inferencia/InferenciaLocalTest.java)
+
+```bash
+./mvnw -Dtest=InferenciaLocalTest test
+```
+
+## Exercício
+
+Conte todos os itens com laço aprimorado usando var e uma lista de listas de String.
+
+Resultado esperado. As sublistas de tamanhos 1 e 2 somam 3.
+
+[Solução em `contar`](InferenciaLocal.java#L30) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/modernos/inferencia/InferenciaLocalTest.java#L21)

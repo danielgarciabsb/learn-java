@@ -1,0 +1,26 @@
+# Lambdas e referências a métodos
+
+Modela funções como valores com interfaces funcionais do Java 8. Uma lambda implementa o método abstrato de uma interface funcional. Use Predicate para testar uma condição, Function para transformar e Comparator para ordenar. Referências a métodos podem expressar a mesma operação.
+
+Lambdas, referências a métodos e java.util.function chegaram no Java 8.
+
+## Exemplos
+
+O predicado seleciona java e jdk. A referência String::length mede cada palavra e o pipeline produz java tem 4 e jdk tem 3.
+
+**Atenção.** Variáveis locais capturadas precisam ser efetivamente finais. Isso não torna o estado do objeto referenciado imutável.
+
+- [Código dos exemplos](Lambdas.java)
+- [Testes do capítulo](../../../../../../../src/test/java/org/aprenderjava/funcional/lambdas/LambdasTest.java)
+
+```bash
+./mvnw -Dtest=LambdasTest test
+```
+
+## Exercício
+
+Adicione uma ordenação estável usando Comparator por comprimento.
+
+Resultado esperado. A lista [java, io, nio] produz [io, nio, java].
+
+[Solução em `porComprimento`](Lambdas.java#L37) · [Teste do exercício](../../../../../../../src/test/java/org/aprenderjava/funcional/lambdas/LambdasTest.java#L21)

@@ -1,0 +1,174 @@
+# Aprender Java 8 a 21
+
+Projeto de estudo em português para aprender ou revisar Java, do primeiro `new` a threads virtuais e padrões de projeto. Cada capítulo tem exemplos em Java com Javadoc, resultados esperados, testes executáveis e um exercício com solução.
+
+## Começar
+
+Selecione um **JDK 21** como SDK do projeto e como JDK do Maven na IDE. No terminal, ajuste `JAVA_HOME` para apontar para a pasta do JDK 21 e coloque seu diretório `bin` no `PATH`. O Maven Wrapper baixa a versão do Maven definida no projeto quando necessário. No Windows, use `mvnw.cmd`.
+
+```bash
+export JAVA_HOME="/caminho/do/jdk-21"
+export PATH="$JAVA_HOME/bin:$PATH"
+./mvnw -version
+./mvnw clean verify
+./mvnw -Dtest=TiposEInstanciasTest test
+```
+
+Abra o README de um capítulo, execute o teste, depois tente resolver o exercício antes de consultar a solução. Na IDE, também é possível rodar cada classe JUnit diretamente.
+
+Para abrir o capítulo de MVC no navegador, execute `./mvnw spring-boot:run` e acesse [o catálogo local](http://127.0.0.1:8080/mvc). O mesmo catálogo está no JAR gerado pelo build.
+
+```bash
+java -jar target/aprender-java-1.0.0.jar
+```
+
+O comando `./mvnw javadoc:javadoc` gera a documentação Java da trilha estável em `target/reports/apidocs/index.html`.
+
+## Trilha em ordem de estudo
+
+### Fundamentos
+
+- [Tipos, variáveis e instanciação](src/main/java/org/aprenderjava/fundamentos/tipos/README.md)
+- [Operadores, conversões e boxing](src/main/java/org/aprenderjava/fundamentos/operadores/README.md)
+- [String, Unicode e StringBuilder](src/main/java/org/aprenderjava/fundamentos/strings/README.md)
+- [Arrays e matrizes](src/main/java/org/aprenderjava/fundamentos/arrays/README.md)
+- [Controle de fluxo](src/main/java/org/aprenderjava/fundamentos/controle/README.md)
+- [Métodos, escopo, static e final](src/main/java/org/aprenderjava/fundamentos/metodos/README.md)
+
+### Orientação a objetos e exceções
+
+- [Encapsulamento, composição, herança e polimorfismo](src/main/java/org/aprenderjava/objetos/polimorfismo/README.md)
+- [Enums e classes internas](src/main/java/org/aprenderjava/objetos/enums/README.md)
+- [Imutabilidade e contratos de valor](src/main/java/org/aprenderjava/objetos/contratos/README.md)
+- [Exceções e recursos](src/main/java/org/aprenderjava/objetos/excecoes/README.md)
+
+### Estruturas de dados e algoritmos
+
+- [Generics, bounds e wildcards](src/main/java/org/aprenderjava/dados/generics/README.md)
+- [List, Set, Map, Queue, Deque e heap](src/main/java/org/aprenderjava/dados/collections/README.md)
+- [Busca e ordenação](src/main/java/org/aprenderjava/dados/algoritmos/README.md)
+- [Árvores binárias de busca](src/main/java/org/aprenderjava/dados/arvores/README.md)
+- [Grafos, BFS e DFS](src/main/java/org/aprenderjava/dados/grafos/README.md)
+
+### Programação funcional
+
+- [Lambdas e referências a métodos](src/main/java/org/aprenderjava/funcional/lambdas/README.md)
+- [Optional](src/main/java/org/aprenderjava/funcional/optional/README.md)
+- [Streams, collectors e paralelismo](src/main/java/org/aprenderjava/funcional/streams/README.md)
+
+### APIs do JDK e execução na JVM
+
+- [BigDecimal e arredondamento](src/main/java/org/aprenderjava/apis/decimais/README.md)
+- [Datas, relógios e fusos](src/main/java/org/aprenderjava/apis/datas/README.md)
+- [Expressões regulares](src/main/java/org/aprenderjava/apis/regex/README.md)
+- [I/O, NIO e codificação](src/main/java/org/aprenderjava/apis/arquivos/README.md)
+- [Cliente HTTP do JDK](src/main/java/org/aprenderjava/apis/http/README.md)
+- [JDBC, parâmetros e transações](src/main/java/org/aprenderjava/apis/jdbc/README.md)
+- [Anotações e reflexão](src/main/java/org/aprenderjava/apis/reflexao/README.md)
+- [JPMS, requires e exports](src/main/java/org/aprenderjava/jvm/jpms/README.md)
+- [JVM, class loading, memória e JFR](src/main/java/org/aprenderjava/jvm/execucao/README.md)
+
+### Linguagem e bibliotecas modernas
+
+- [Fábricas de coleções imutáveis](src/main/java/org/aprenderjava/modernos/fabricascolecoes/README.md)
+- [Inferência local com var](src/main/java/org/aprenderjava/modernos/inferencia/README.md)
+- [Formatação compacta de números](src/main/java/org/aprenderjava/modernos/numeroscompactos/README.md)
+- [Expressões switch e yield](src/main/java/org/aprenderjava/modernos/switchexpressao/README.md)
+- [Text blocks](src/main/java/org/aprenderjava/modernos/textblocks/README.md)
+- [Records e pattern matching com instanceof](src/main/java/org/aprenderjava/modernos/records/README.md)
+- [Tipos selados](src/main/java/org/aprenderjava/modernos/selados/README.md)
+- [Conversões float16](src/main/java/org/aprenderjava/modernos/float16/README.md)
+- [Record patterns e switch com padrões](src/main/java/org/aprenderjava/modernos/patternmatching/README.md)
+- [Coleções sequenciadas](src/main/java/org/aprenderjava/modernos/sequenciadas/README.md)
+
+### Concorrência
+
+- [Threads, Runnable e interrupção](src/main/java/org/aprenderjava/concorrencia/threads/README.md)
+- [Executores, Callable e Future](src/main/java/org/aprenderjava/concorrencia/future/README.md)
+- [CompletableFuture](src/main/java/org/aprenderjava/concorrencia/completable/README.md)
+- [Condições de corrida, sincronização e visibilidade](src/main/java/org/aprenderjava/concorrencia/sincronizacao/README.md)
+- [Fork/Join](src/main/java/org/aprenderjava/concorrencia/forkjoin/README.md)
+- [Locks, deadlock e prevenção](src/main/java/org/aprenderjava/concorrencia/deadlock/README.md)
+- [Threads virtuais](src/main/java/org/aprenderjava/concorrencia/virtuais/README.md)
+
+### Padrões criacionais
+
+- [Abstract Factory](src/main/java/org/aprenderjava/padroes/criacionais/abstractfactory/README.md)
+- [Builder](src/main/java/org/aprenderjava/padroes/criacionais/builder/README.md)
+- [Factory Method](src/main/java/org/aprenderjava/padroes/criacionais/factorymethod/README.md)
+- [Prototype](src/main/java/org/aprenderjava/padroes/criacionais/prototype/README.md)
+- [Singleton](src/main/java/org/aprenderjava/padroes/criacionais/singleton/README.md)
+
+### Padrões estruturais
+
+- [Adapter](src/main/java/org/aprenderjava/padroes/estruturais/adapter/README.md)
+- [Bridge](src/main/java/org/aprenderjava/padroes/estruturais/bridge/README.md)
+- [Composite](src/main/java/org/aprenderjava/padroes/estruturais/composite/README.md)
+- [Decorator](src/main/java/org/aprenderjava/padroes/estruturais/decorator/README.md)
+- [Facade](src/main/java/org/aprenderjava/padroes/estruturais/facade/README.md)
+- [Flyweight](src/main/java/org/aprenderjava/padroes/estruturais/flyweight/README.md)
+- [Proxy](src/main/java/org/aprenderjava/padroes/estruturais/proxy/README.md)
+
+### Padrões comportamentais
+
+- [Chain of Responsibility](src/main/java/org/aprenderjava/padroes/comportamentais/chainofresponsibility/README.md)
+- [Command](src/main/java/org/aprenderjava/padroes/comportamentais/command/README.md)
+- [Interpreter](src/main/java/org/aprenderjava/padroes/comportamentais/interpreter/README.md)
+- [Iterator](src/main/java/org/aprenderjava/padroes/comportamentais/iterator/README.md)
+- [Mediator](src/main/java/org/aprenderjava/padroes/comportamentais/mediator/README.md)
+- [Memento](src/main/java/org/aprenderjava/padroes/comportamentais/memento/README.md)
+- [Observer](src/main/java/org/aprenderjava/padroes/comportamentais/observer/README.md)
+- [State](src/main/java/org/aprenderjava/padroes/comportamentais/state/README.md)
+- [Strategy](src/main/java/org/aprenderjava/padroes/comportamentais/strategy/README.md)
+- [Template Method](src/main/java/org/aprenderjava/padroes/comportamentais/templatemethod/README.md)
+- [Visitor](src/main/java/org/aprenderjava/padroes/comportamentais/visitor/README.md)
+
+### Padrões complementares
+
+- [Simple Factory](src/main/java/org/aprenderjava/padroes/complementares/simplefactory/README.md)
+- [Model–View–Controller](src/main/java/org/aprenderjava/padroes/complementares/mvc/README.md)
+
+## Índice por versão
+
+A tabela indica quando os recursos selecionados ficaram disponíveis na versão estável. O projeto inteiro é compilado e testado com JDK 21. Os capítulos também apresentam conceitos anteriores ao Java 8 em que a linguagem se apoia.
+
+| Java | Recursos para praticar |
+| --- | --- |
+| 8 | [Lambdas](src/main/java/org/aprenderjava/funcional/lambdas/README.md) · [Streams](src/main/java/org/aprenderjava/funcional/streams/README.md) · [Optional](src/main/java/org/aprenderjava/funcional/optional/README.md) · [java.time](src/main/java/org/aprenderjava/apis/datas/README.md) · [CompletableFuture](src/main/java/org/aprenderjava/concorrencia/completable/README.md) |
+| 9 | [JPMS](src/main/java/org/aprenderjava/jvm/jpms/README.md) · [List.of, Set.of e Map.of](src/main/java/org/aprenderjava/modernos/fabricascolecoes/README.md) |
+| 10 | [var](src/main/java/org/aprenderjava/modernos/inferencia/README.md) · [List.copyOf](src/main/java/org/aprenderjava/modernos/fabricascolecoes/README.md) |
+| 11 | [HttpClient](src/main/java/org/aprenderjava/apis/http/README.md) · [Files.readString e writeString](src/main/java/org/aprenderjava/apis/arquivos/README.md) |
+| 12 | [Formatação compacta de números](src/main/java/org/aprenderjava/modernos/numeroscompactos/README.md) |
+| 13 | [ByteBuffer.slice(int, int)](src/main/java/org/aprenderjava/apis/arquivos/README.md) |
+| 14 | [Expressões switch](src/main/java/org/aprenderjava/modernos/switchexpressao/README.md) |
+| 15 | [Text blocks e String.formatted](src/main/java/org/aprenderjava/modernos/textblocks/README.md) |
+| 16 | [Records e padrões para instanceof](src/main/java/org/aprenderjava/modernos/records/README.md) |
+| 17 | [Tipos selados](src/main/java/org/aprenderjava/modernos/selados/README.md) |
+| 18 | [UTF-8 como charset padrão](src/main/java/org/aprenderjava/apis/arquivos/README.md) |
+| 19 | [Future.resultNow e Future.state](src/main/java/org/aprenderjava/concorrencia/future/README.md) |
+| 20 | [Conversão float16](src/main/java/org/aprenderjava/modernos/float16/README.md) |
+| 21 | [Record patterns e switch com padrões](src/main/java/org/aprenderjava/modernos/patternmatching/README.md) · [Coleções sequenciadas](src/main/java/org/aprenderjava/modernos/sequenciadas/README.md) · [Threads virtuais](src/main/java/org/aprenderjava/concorrencia/virtuais/README.md) |
+
+## Laboratório preview do Java 21
+
+O perfil `preview` acrescenta os exemplos e testes experimentais à suíte. O JDK precisa ser da versão 21 para compilar e executar essa sintaxe específica. A saída do perfil fica em `target/preview`.
+
+```bash
+./mvnw -Ppreview verify
+./mvnw -Ppreview -Dtest=ConcorrenciaEstruturadaTest test
+./mvnw -Ppreview javadoc:javadoc
+```
+
+- [String Templates (Java 21 preview)](src/preview/java/org/aprenderjava/preview/stringtemplates/README.md)
+- [Foreign Function & Memory (Java 21 preview)](src/preview/java/org/aprenderjava/preview/memoriaestrangeira/README.md)
+- [Padrões e variáveis sem nome (Java 21 preview)](src/preview/java/org/aprenderjava/preview/semnome/README.md)
+- [Classes sem nome e main de instância (Java 21 preview)](src/preview/java/org/aprenderjava/preview/maininstancia/README.md)
+- [Scoped Values (Java 21 preview)](src/preview/java/org/aprenderjava/preview/scopedvalues/README.md)
+- [Structured Concurrency (Java 21 preview)](src/preview/java/org/aprenderjava/preview/estruturada/README.md)
+
+## Referências
+
+- [Evolução da linguagem Java por versão](https://docs.oracle.com/en/java/javase/21/language/java-language-changes-release.html)
+- [Mudanças no JDK por versão](https://docs.oracle.com/en/java/javase/21/migrate/significant-changes-jdk-release.html)
+- [APIs preview do Java 21](https://docs.oracle.com/en/java/javase/21/docs/api/preview-list.html)
+- [Catálogo original dos padrões GoF](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610)

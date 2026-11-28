@@ -1,0 +1,26 @@
+# Flyweight
+
+Compartilha o estado intrínseco de vários objetos leves. Um Glifo contém o caractere imutável e vive no cache da FabricaGlifos. A posição pertence a Ocorrencia e varia para cada uso.
+
+Este padrão faz parte dos 23 padrões do catálogo GoF.
+
+## Exemplos
+
+Duas ocorrências de J compartilham a mesma instância.
+
+**Atenção.** Estado variável, como a posição, pertence ao contexto. Um cache precisa de política de tamanho em domínios grandes.
+
+- [Código dos exemplos](Flyweight.java)
+- [Testes do capítulo](../../../../../../../../src/test/java/org/aprenderjava/padroes/estruturais/flyweight/FlyweightTest.java)
+
+```bash
+./mvnw -Dtest=FlyweightTest test
+```
+
+## Exercício
+
+Represente o mesmo J nas posições 0 e 3 sem misturar as coordenadas.
+
+Resultado esperado. As posições distintas produzem J@0 e J@3.
+
+[Solução em `posicionarGlifo`](Flyweight.java#L30) · [Teste do exercício](../../../../../../../../src/test/java/org/aprenderjava/padroes/estruturais/flyweight/FlyweightTest.java#L21)
