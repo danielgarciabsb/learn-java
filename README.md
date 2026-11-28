@@ -88,6 +88,18 @@ As APIs do JDK oferecem recursos prontos para tarefas como trabalhar com datas, 
 - [JPMS, requires e exports](src/main/java/org/aprenderjava/jvm/jpms/README.md)
 - [JVM, class loading, memória e JFR](src/main/java/org/aprenderjava/jvm/execucao/README.md)
 
+### Persistência e regras de negócio com Spring
+
+Mostra como mapear objetos para tabelas, encapsular o acesso ao banco e coordenar operações de negócio. Um catálogo de estoque liga as entidades JPA ao Hibernate, compara um DAO manual com um repositório Spring Data e reserva lotes em um service transacional. O projeto usa H2 em memória.
+
+[Guia de persistência e regras de negócio](src/main/java/org/aprenderjava/persistencia/README.md)
+
+- [Entidades JPA e relacionamentos](src/main/java/org/aprenderjava/persistencia/entidades/README.md)
+- [Hibernate e o contexto de persistência](src/main/java/org/aprenderjava/persistencia/hibernate/README.md)
+- [DAO com EntityManager e JPQL](src/main/java/org/aprenderjava/persistencia/dao/README.md)
+- [Repositórios Spring Data JPA](src/main/java/org/aprenderjava/persistencia/repositorios/README.md)
+- [Services Spring, regras de negócio e transações](src/main/java/org/aprenderjava/persistencia/servicos/README.md)
+
 ### Linguagem e bibliotecas modernas
 
 Reúne recursos incorporados em versões posteriores ao Java 8. Alguns mudam como se escreve o código, como `var`, records e padrões em `switch`. Outros acrescentam operações às bibliotecas, como formatação compacta de números e acesso às extremidades de coleções sequenciadas.

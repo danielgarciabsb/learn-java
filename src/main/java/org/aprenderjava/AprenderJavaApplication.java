@@ -3,7 +3,7 @@ package org.aprenderjava;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-/** Inicia a aplicação Spring Boot que hospeda o capítulo de MVC. */
+/** Inicia a aplicação Spring Boot com o catálogo MVC e os exemplos de persistência. */
 @SpringBootApplication
 public class AprenderJavaApplication {
 

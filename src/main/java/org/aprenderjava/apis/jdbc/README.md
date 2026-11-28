@@ -10,6 +10,8 @@ Use JDBC quando quiser enviar SQL diretamente ao banco, como gerar um relatório
 
 Uma `Connection` carrega o estado da transação. Com autocommit desativado, várias alterações aguardam o mesmo `commit`. Um `rollback` desfaz as que ainda estão pendentes. Um `PreparedStatement` recebe SQL com posições `?` e vincula os valores separadamente. Para consultar, avance o cursor com `ResultSet.next()` antes de ler as colunas da linha atual.
 
+JDBC também é a API usada pelo Hibernate para enviar SQL ao banco. Veja como o ORM mapeia os objetos e sincroniza mudanças no contexto de persistência. [Capítulo de Hibernate](../../persistencia/hibernate/README.md)
+
 ## Exemplos
 
 O teste insere e encontra o tema Java em H2 em memória.

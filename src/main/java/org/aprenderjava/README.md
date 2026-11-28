@@ -4,3 +4,4 @@ A classe [AprenderJavaApplication](AprenderJavaApplication.java) inicializa o Sp
 
 - [Trilha completa de Java](../../../../../README.md)
 - [Capítulo de MVC e comandos para abrir o catálogo](padroes/complementares/mvc/README.md)
+- [Guia de persistência e regras de negócio](persistencia/README.md)

@@ -22,6 +22,8 @@ Recebe a entrada do usuário, chama o modelo e escolhe como devolver a resposta.
 
 O parâmetro `Model` do Spring é o objeto usado pelo controller para levar atributos à vista. Neste capítulo, ele transporta a lista com a chave `assuntos`. A classe `Catalogo` representa o modelo do domínio e contém a regra de filtragem.
 
+Quando um caso de uso exige coordenar entidades ou confirmar várias mudanças no banco, o controller pode delegá-lo a um service. Veja como essa divisão funciona no exemplo de reserva de estoque. [Capítulo de services Spring](../../../persistencia/servicos/README.md)
+
 ## Exemplos
 
 `GET /mvc` mostra os quatro assuntos. `GET /mvc?categoria=java` mostra os dois assuntos de Java, e `GET /mvc?categoria=padroes` mostra Builder e Strategy. Uma categoria desconhecida ou vazia retorna HTTP 400.
