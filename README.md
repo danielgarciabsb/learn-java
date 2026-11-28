@@ -30,6 +30,8 @@ O comando `./mvnw javadoc:javadoc` gera a documentação Java da trilha estável
 
 Reúne os elementos usados em qualquer programa Java. Você aprende a representar dados com tipos e variáveis, a criar objetos com `new` e a usar condições, laços e métodos para controlar o que o programa faz.
 
+[Guia de fundamentos](src/main/java/org/aprenderjava/fundamentos/README.md)
+
 - [Tipos, variáveis e instanciação](src/main/java/org/aprenderjava/fundamentos/tipos/README.md)
 - [Operadores, conversões e boxing](src/main/java/org/aprenderjava/fundamentos/operadores/README.md)
 - [String, Unicode e StringBuilder](src/main/java/org/aprenderjava/fundamentos/strings/README.md)
@@ -41,6 +43,8 @@ Reúne os elementos usados em qualquer programa Java. Você aprende a representa
 
 Mostra como dividir um problema em objetos que cuidam de seus próprios dados e cooperam por meio de métodos e interfaces. As exceções entram nesse desenho como parte do contrato de uma operação, pois indicam como ela comunica uma falha ao chamador.
 
+[Guia de orientação a objetos](src/main/java/org/aprenderjava/objetos/README.md)
+
 - [Encapsulamento, composição, herança e polimorfismo](src/main/java/org/aprenderjava/objetos/polimorfismo/README.md)
 - [Enums e classes internas](src/main/java/org/aprenderjava/objetos/enums/README.md)
 - [Imutabilidade e contratos de valor](src/main/java/org/aprenderjava/objetos/contratos/README.md)
@@ -49,6 +53,8 @@ Mostra como dividir um problema em objetos que cuidam de seus próprios dados e 
 ### Estruturas de dados e algoritmos
 
 Uma estrutura de dados define como os valores ficam organizados. Um algoritmo define os passos para operar sobre eles. Os capítulos juntam essas duas ideias para explicar por que a escolha entre uma lista, um mapa, uma árvore ou um grafo afeta o custo de buscar, ordenar ou percorrer os dados.
+
+[Guia de estruturas de dados](src/main/java/org/aprenderjava/dados/README.md)
 
 - [Generics, bounds e wildcards](src/main/java/org/aprenderjava/dados/generics/README.md)
 - [List, Set, Map, Queue, Deque e heap](src/main/java/org/aprenderjava/dados/collections/README.md)
@@ -60,6 +66,8 @@ Uma estrutura de dados define como os valores ficam organizados. Um algoritmo de
 
 É chamada funcional porque usa funções como parte da solução. Uma lambda pode representar uma regra de filtragem, uma transformação ou um critério de ordenação, e essas operações podem ser combinadas para processar os dados. `Optional` permite aplicar operações semelhantes a um resultado que pode estar ausente.
 
+[Guia de programação funcional](src/main/java/org/aprenderjava/funcional/README.md)
+
 - [Lambdas e referências a métodos](src/main/java/org/aprenderjava/funcional/lambdas/README.md)
 - [Optional](src/main/java/org/aprenderjava/funcional/optional/README.md)
 - [Streams, collectors e paralelismo](src/main/java/org/aprenderjava/funcional/streams/README.md)
@@ -67,6 +75,8 @@ Uma estrutura de dados define como os valores ficam organizados. Um algoritmo de
 ### APIs do JDK e execução na JVM
 
 As APIs do JDK oferecem recursos prontos para tarefas como trabalhar com datas, arquivos, HTTP e SQL. Os capítulos sobre execução explicam como a JVM carrega o código, organiza a memória e produz informações de diagnóstico. O grupo reúne o que a plataforma oferece à aplicação e o que acontece ao executá-la.
+
+[Guia das APIs do JDK](src/main/java/org/aprenderjava/apis/README.md) · [Guia de execução na JVM](src/main/java/org/aprenderjava/jvm/README.md)
 
 - [BigDecimal e arredondamento](src/main/java/org/aprenderjava/apis/decimais/README.md)
 - [Datas, relógios e fusos](src/main/java/org/aprenderjava/apis/datas/README.md)
@@ -81,6 +91,8 @@ As APIs do JDK oferecem recursos prontos para tarefas como trabalhar com datas, 
 ### Linguagem e bibliotecas modernas
 
 Reúne recursos incorporados em versões posteriores ao Java 8. Alguns mudam como se escreve o código, como `var`, records e padrões em `switch`. Outros acrescentam operações às bibliotecas, como formatação compacta de números e acesso às extremidades de coleções sequenciadas.
+
+[Guia de recursos modernos](src/main/java/org/aprenderjava/modernos/README.md)
 
 - [Fábricas de coleções imutáveis](src/main/java/org/aprenderjava/modernos/fabricascolecoes/README.md)
 - [Inferência local com var](src/main/java/org/aprenderjava/modernos/inferencia/README.md)
@@ -97,6 +109,8 @@ Reúne recursos incorporados em versões posteriores ao Java 8. Alguns mudam com
 
 Concorrência é a capacidade de fazer várias tarefas progredirem durante o mesmo período, como atender outras requisições enquanto uma aguarda o banco. Este grupo explica como iniciar e compor tarefas, receber resultados, tratar cancelamentos e coordenar o acesso a dados compartilhados.
 
+[Guia de concorrência](src/main/java/org/aprenderjava/concorrencia/README.md)
+
 - [Threads, Runnable e interrupção](src/main/java/org/aprenderjava/concorrencia/threads/README.md)
 - [Executores, Callable e Future](src/main/java/org/aprenderjava/concorrencia/future/README.md)
 - [CompletableFuture](src/main/java/org/aprenderjava/concorrencia/completable/README.md)
@@ -109,6 +123,8 @@ Concorrência é a capacidade de fazer várias tarefas progredirem durante o mes
 
 O catálogo GoF divide seus 23 padrões em três famílias. Os **criacionais** organizam a criação de objetos. A questão é quem decide a classe concreta, quais etapas montam a instância e quando ela pode ser reutilizada. Factory Method delega a escolha do produto a uma subclasse, enquanto Builder concentra a montagem em etapas. [Catálogo GoF](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610)
 
+[Visão geral dos padrões](src/main/java/org/aprenderjava/padroes/README.md) · [Guia dos criacionais](src/main/java/org/aprenderjava/padroes/criacionais/README.md)
+
 - [Abstract Factory](src/main/java/org/aprenderjava/padroes/criacionais/abstractfactory/README.md)
 - [Builder](src/main/java/org/aprenderjava/padroes/criacionais/builder/README.md)
 - [Factory Method](src/main/java/org/aprenderjava/padroes/criacionais/factorymethod/README.md)
@@ -118,6 +134,8 @@ O catálogo GoF divide seus 23 padrões em três famílias. Os **criacionais** o
 ### Padrões estruturais
 
 São chamados **estruturais** porque organizam como classes e objetos se encaixam para formar uma estrutura maior. Adapter encaixa um componente existente no contrato esperado pelo cliente. Facade oferece uma interface mais simples para usar vários subsistemas em conjunto.
+
+[Guia dos estruturais](src/main/java/org/aprenderjava/padroes/estruturais/README.md)
 
 - [Adapter](src/main/java/org/aprenderjava/padroes/estruturais/adapter/README.md)
 - [Bridge](src/main/java/org/aprenderjava/padroes/estruturais/bridge/README.md)
@@ -130,6 +148,8 @@ São chamados **estruturais** porque organizam como classes e objetos se encaixa
 ### Padrões comportamentais
 
 São chamados **comportamentais** porque organizam o que acontece quando os objetos trabalham juntos. Eles tratam de quem toma uma decisão, quem executa uma etapa e como uma solicitação ou evento chega a outros objetos. Observer define como os assinantes recebem uma notificação, enquanto Strategy deixa a execução de uma etapa a cargo do algoritmo escolhido.
+
+[Guia dos comportamentais](src/main/java/org/aprenderjava/padroes/comportamentais/README.md)
 
 - [Chain of Responsibility](src/main/java/org/aprenderjava/padroes/comportamentais/chainofresponsibility/README.md)
 - [Command](src/main/java/org/aprenderjava/padroes/comportamentais/command/README.md)
@@ -146,6 +166,8 @@ São chamados **comportamentais** porque organizam o que acontece quando os obje
 ### Padrões complementares
 
 Este grupo amplia a trilha com dois exemplos de escopos diferentes. Simple Factory centraliza a escolha de uma implementação no código. MVC organiza, na escala de uma aplicação, as responsabilidades do modelo, da vista e do controlador.
+
+[Guia dos complementares](src/main/java/org/aprenderjava/padroes/complementares/README.md)
 
 - [Simple Factory](src/main/java/org/aprenderjava/padroes/complementares/simplefactory/README.md)
 - [Model–View–Controller](src/main/java/org/aprenderjava/padroes/complementares/mvc/README.md)
@@ -174,6 +196,8 @@ A tabela indica quando os recursos selecionados ficaram disponíveis na versão 
 ## Laboratório preview do Java 21
 
 Este grupo explora recursos que o JDK 21 disponibilizou em caráter experimental, como concorrência estruturada, memória estrangeira e novas formas de escrever padrões. O perfil `preview` acrescenta os exemplos e testes à suíte. O JDK precisa ser da versão 21 para compilar e executar essa sintaxe específica. A saída do perfil fica em `target/preview`.
+
+[Guia do laboratório preview](src/preview/java/org/aprenderjava/preview/README.md)
 
 ```bash
 ./mvnw -Ppreview verify
