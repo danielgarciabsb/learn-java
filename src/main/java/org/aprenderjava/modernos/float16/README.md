@@ -8,6 +8,10 @@ As duas operações de conversão foram adicionadas ao Java 20.
 
 Use representações de meia precisão quando um dispositivo, arquivo ou protocolo exige IEEE 754 `binary16`, como um buffer para processamento gráfico. Essas conversões permitem ler e escrever os bits esperados, desde que a aplicação aceite a perda de precisão envolvida.
 
+## Como funciona
+
+`Float.floatToFloat16` arredonda o valor para a representação binária de 16 bits e devolve esse conjunto de bits em um `short`. `Float.float16ToFloat` interpreta esses bits e reconstrói o valor. Como `binary16` tem menos bits de significando, números próximos podem produzir o mesmo código, como ocorre com `1.0001f` e `1.0f` no capítulo.
+
 ## Exemplos
 
 O valor 1,5 é representável em meia precisão e volta exatamente.

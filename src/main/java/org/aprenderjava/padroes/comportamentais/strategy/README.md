@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Strategy quando o mesmo fluxo deve poder escolher entre várias formas de resolver uma etapa. Num checkout, o cálculo de frete pode usar retirada, entrega expressa ou entrega padrão. O checkout chama a estratégia selecionada de acordo com o pedido.
 
+## Como funciona
+
+O contexto guarda uma implementação do contrato do algoritmo e a invoca no ponto de decisão. O cliente fornece a estratégia percentual ou fixa ao criar o carrinho. A regra comum de calcular o total continua no carrinho, incluindo o limite inferior zero e o arredondamento.
+
 ## Exemplos
 
 A estratégia de 10% reduz 100,00 para 90,00.

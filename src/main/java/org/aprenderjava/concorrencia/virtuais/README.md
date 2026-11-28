@@ -8,6 +8,10 @@ Threads virtuais se tornaram definitivas no Java 21 (JEP 444), após preview no 
 
 Use threads virtuais quando precisa manter muitas tarefas concorrentes que passam boa parte do tempo aguardando I/O, como chamadas HTTP. Cada tarefa pode usar código bloqueante comum. Se o serviço remoto ou o banco tiver capacidade limitada, um semáforo pode limitar quantas tarefas o acessam ao mesmo tempo.
 
+## Como funciona
+
+A JVM executa threads virtuais sobre threads de plataforma chamadas portadoras. Em muitos bloqueios de I/O, a thread virtual pode liberar a portadora até poder progredir. Isso permite aumentar a concorrência em cargas com espera. Um semáforo controla o acesso simultâneo a um recurso com capacidade própria, como um pool de conexões.
+
 ## Exemplos
 
 Duas tarefas sinalizam que são virtuais e que rodam em threads distintas.

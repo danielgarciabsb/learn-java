@@ -8,6 +8,10 @@ Records e pattern matching para instanceof se tornaram definitivos no Java 16.
 
 Use um `record` para dados que circulam juntos, como uma coordenada, o resultado de uma consulta ou um DTO. Use um padrão em `instanceof` quando receber um valor de tipo mais geral e precisar agir após reconhecer o seu tipo, como ao extrair os dados de um evento específico.
 
+## Como funciona
+
+Os componentes de um `record` originam campos privados finais e métodos de acesso. O construtor compacto pode validar ou ajustar os argumentos antes de o compilador atribuí-los aos campos. Em `objeto instanceof Aula aula`, o compilador só dá acesso a `aula` nos caminhos em que o teste garantiu o tipo.
+
 ## Exemplos
 
 O record de Aula com tema Java e duração 20 gera o rótulo Java (20 min). Uma entrada de outro tipo é ignorada.

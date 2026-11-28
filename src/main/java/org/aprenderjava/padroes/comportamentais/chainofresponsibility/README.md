@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Chain of Responsibility quando várias etapas podem responder à mesma solicitação e você quer definir a ordem das tentativas. Um pedido de suporte pode passar por triagem automática, suporte técnico e atendimento humano até que alguém consiga resolvê-lo.
 
+## Como funciona
+
+Cada elo guarda a referência ao próximo e avalia se pode responder ao pedido recebido. Quando encontra uma correspondência, devolve sua resposta e encerra o encaminhamento. O último elo precisa definir o que acontece quando ninguém atende, e a ordem da cadeia determina a prioridade entre respostas possíveis.
+
 ## Exemplos
 
 Um pedido sobre acesso é respondido pelo suporte técnico.

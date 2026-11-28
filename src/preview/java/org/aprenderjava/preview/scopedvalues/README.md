@@ -8,6 +8,10 @@ Recurso experimental do JDK 21 (JEP 446). Ative o perfil Maven preview.
 
 Use `ScopedValue` para disponibilizar contexto somente durante um trecho de execução. Por exemplo, o código que atende uma requisição pode vincular um identificador de rastreamento, e métodos chamados dentro desse escopo podem usá-lo nos logs. Ao sair do escopo, a vinculação anterior é restaurada.
 
+## Como funciona
+
+`ScopedValue.newInstance()` cria a chave. `where(chave, valor).call(...)` ativa uma vinculação durante a chamada. Um escopo interno pode vincular outro valor à mesma chave. Quando ele termina, inclusive por exceção, as leituras voltam a enxergar o valor do escopo anterior.
+
 ## Exemplos
 
 O valor Java fica acessível dentro do escopo e a chave volta a ficar desvinculada ao fim.

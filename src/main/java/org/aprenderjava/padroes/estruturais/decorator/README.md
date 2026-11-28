@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Decorator para acrescentar comportamento a um objeto mantendo a mesma interface. Na leitura de um arquivo compactado, você pode envolver um `InputStream` com buffer e descompressão. O código consumidor continua usando a operação de leitura e a ordem das camadas fica explícita na composição.
 
+## Como funciona
+
+O decorador implementa a mesma interface do objeto que recebe no construtor. Cada chamada passa pelo decorador, que pode fazer trabalho antes ou depois de delegar ao objeto envolvido. Como outro decorador tem a mesma interface, é possível empilhar camadas. Inverter a composição de prefixo e colchetes altera o texto produzido.
+
 ## Exemplos
 
 O texto Java recebe o prefixo Tema: e produz Tema: Java.

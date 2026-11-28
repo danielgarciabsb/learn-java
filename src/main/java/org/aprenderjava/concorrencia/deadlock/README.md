@@ -6,6 +6,10 @@ Demonstra um ciclo de espera entre duas threads e o evita com ordem global de lo
 
 Estude deadlock para diagnosticar situações em que várias tarefas param esperando umas pelas outras. Em transferências simultâneas entre duas contas, por exemplo, todas as operações podem adquirir primeiro o lock da conta de menor identificador para impedir um ciclo de espera.
 
+## Como funciona
+
+O deadlock do exemplo forma um ciclo de dependência. A primeira thread possui A e espera B, enquanto a segunda possui B e espera A. `ThreadMXBean` examina os bloqueios para detectar esse ciclo. Se todas as operações adquirem A antes de B, ninguém pode reservar B e esperar A, eliminando essa possibilidade de ciclo.
+
 ## Exemplos
 
 O teste inicia uma JVM filha e confirma que ThreadMXBean encontrou os dois participantes do ciclo.

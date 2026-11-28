@@ -6,6 +6,10 @@ Observa a JVM com classes carregadas, MXBeans e Java Flight Recorder. O class lo
 
 Conhecer class loaders e memória da JVM ajuda a investigar classes não encontradas, pressão no heap e pausas de coleta. Use JFR para gravar o que ocorreu durante um período de lentidão e correlacionar eventos da JVM com operações da aplicação.
 
+## Como funciona
+
+O carregador associa uma classe ao seu contexto de carregamento. A JVM usa regiões de memória para objetos, stacks de execução e metadados. Os MXBeans expõem métricas dessas áreas e dos coletores. JFR registra eventos durante um intervalo, permitindo relacionar uma pausa de coleta ou uma operação demorada ao momento em que ocorreu.
+
 ## Exemplos
 
 O exemplo consulta o class loader, a memória de heap e os coletores habilitados.

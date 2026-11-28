@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Iterator para percorrer elementos de maneira uniforme, mesmo quando cada estrutura os armazena de um jeito diferente. Um leitor de catálogo pode entregar itens na ordem escolhida e preservar a posição de cada leitura, permitindo que dois consumidores percorram o catálogo independentemente.
 
+## Como funciona
+
+`Iterable.iterator()` entrega um cursor com estado próprio. `hasNext()` verifica se ainda existe um item, e `next()` devolve o próximo e avança o cursor. O laço `for-each` usa esse contrato. Se o iterador chegou ao fim, `next()` lança `NoSuchElementException`.
+
 ## Exemplos
 
 O laço for-each visita Java e JVM na ordem cadastrada.

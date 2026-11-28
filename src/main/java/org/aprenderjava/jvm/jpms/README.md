@@ -8,6 +8,10 @@ O Java Platform Module System chegou no Java 9.
 
 Use módulos nomeados quando uma biblioteca precisa publicar sua API e manter os pacotes de implementação encapsulados. Uma biblioteca de relatórios pode exportar a interface pública e declarar as dependências com `requires`, deixando formatadores internos acessíveis apenas ao próprio módulo.
 
+## Como funciona
+
+`requires` cria a relação de leitura entre módulos. `exports` permite que módulos leitores acessem os tipos públicos de um pacote. Um pacote interno fica encapsulado mesmo quando suas classes são públicas. No exemplo, `ModuleFinder` localiza descritores e uma `ModuleLayer` carrega a biblioteca e o consumidor a partir da configuração resolvida.
+
 ## Exemplos
 
 O módulo consumidor usa a API exportada da biblioteca e produz Tema: Java.

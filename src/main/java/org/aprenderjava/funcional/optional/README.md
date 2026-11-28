@@ -8,6 +8,10 @@ Optional está disponível desde Java 8.
 
 Use `Optional` no retorno de operações em que a ausência é um resultado esperado, como procurar um cliente por código. O chamador pode transformar o valor se ele existir, calcular uma alternativa quando estiver ausente ou lançar uma exceção apropriada no ponto em que o valor passa a ser obrigatório.
 
+## Como funciona
+
+Um `Optional` carrega um valor presente ou representa ausência. `map` e `filter` só executam suas funções quando há valor. `flatMap` encadeia uma operação que já retorna `Optional`. Em `orElseGet`, o fornecedor é chamado apenas para o caso vazio, o que evita calcular antecipadamente uma alternativa custosa.
+
 ## Exemplos
 
 A busca pelo nome Java entrega JAVA e nomes vazios ou ausentes são tratados como ausência.

@@ -8,6 +8,10 @@ Files.readString e writeString chegaram no Java 11. ByteBuffer.slice(int, int) c
 
 Use `Path` e `Files` para ler configurações, importar CSVs, listar diretórios e gravar relatórios. Especificar UTF-8 ajuda a manter os acentos quando um arquivo passa entre sistemas. Use buffers quando precisar manipular os bytes diretamente, como ao ler um trecho de um cabeçalho binário.
 
+## Como funciona
+
+`Path` representa a localização e `Files` usa o provedor do sistema de arquivos para executar operações. O charset define como converter caracteres em bytes e vice-versa. Em `ByteBuffer.slice`, a vista tem seu próprio cursor e compartilha a região de bytes especificada com a origem.
+
 ## Exemplos
 
 O texto ação atravessa escrita e leitura em UTF-8. A vista de ByteBuffer extrai 2 e 3 de {1, 2, 3, 4}.

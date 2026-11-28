@@ -6,7 +6,13 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 ## Para que serve
 
-Use Facade para oferecer uma operação simples que coordena vários subsistemas. Uma tela pode chamar `publicarRelatorio()` e a fachada cuidar de gerar o PDF, armazenar o arquivo e registrar a publicação. Quando a mesma operação é chamada de outro lugar, a sequência de passos continua sendo definida em um único ponto.
+Use Facade para esconder do chamador os detalhes de como vários subsistemas trabalham juntos. Uma tela pode chamar apenas `publicarRelatorio()`. A fachada sabe quais serviços geram o PDF, armazenam o arquivo e registram a publicação, e em que ordem chamá-los. Com isso, os serviços e a sequência podem evoluir sem mudar a tela, desde que o contrato de `publicarRelatorio()` seja preservado.
+
+Os subsistemas podem continuar acessíveis para quem precisa de operações mais específicas.
+
+## Como funciona
+
+O método da fachada concentra o conhecimento da sequência e dos serviços que participam dela. No código, `Balcao.pedir()` verifica o estoque antes de solicitar a cobrança e o agendamento. Cada subsistema mantém suas próprias regras. O chamador depende do contrato de `pedir()`, incluindo a resposta para item indisponível.
 
 ## Exemplos
 

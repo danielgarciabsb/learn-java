@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use State quando as operações de um objeto dependem da etapa do seu ciclo de vida. Um pedido pendente aceita pagamento, e um pedido pago passa a aceitar envio. Cada estado define o que acontece em cada operação e qual é a próxima etapa quando há transição.
 
+## Como funciona
+
+O contexto guarda uma referência ao estado atual e delega operações a ele. Cada implementação de estado define o comportamento da operação e o próximo estado. No capítulo, `Pendente.confirmar()` produz `Confirmada`, e `Confirmada.confirmar()` devolve a própria instância para preservar uma confirmação já feita.
+
 ## Exemplos
 
 Uma inscrição pendente passa a confirmada.

@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Bridge quando duas dimensões de um sistema precisam evoluir separadamente. Por exemplo, alertas informativos e urgentes podem ser enviados por e-mail ou SMS. Cada tipo de alerta cuida do conteúdo, e cada canal cuida do envio. A aplicação combina as duas escolhas ao montar o alerta.
 
+## Como funciona
+
+A abstração mantém uma referência para a interface que implementa parte do trabalho. As variantes da abstração podem ajustar seus próprios dados e delegar pelo mesmo contrato. No capítulo, o cartão destacado acrescenta seu rótulo, e o renderizador continua responsável por produzir a saída no formato escolhido.
+
 ## Exemplos
 
 O cartão simples usa renderização em texto, e o destacado combina com os dois renderizadores.

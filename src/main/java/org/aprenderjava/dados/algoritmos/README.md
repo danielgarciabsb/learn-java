@@ -6,6 +6,10 @@ Contrasta busca linear, busca binária e merge sort. A busca linear funciona em 
 
 Use busca linear para procurar dados sem ordenação, como um item em um lote recém-importado. Use busca binária para consultas em dados já ordenados. Uma ordenação estável como merge sort é útil para classificar registros por uma chave preservando a ordem anterior entre registros com o mesmo valor.
 
+## Como funciona
+
+A busca binária compara o elemento central e descarta metade do intervalo a cada passo, por isso depende da ordem da entrada. Merge sort divide a faixa até sobrar um item e depois intercala as duas metades em ordem. No exemplo, escolher o lado esquerdo no empate preserva a ordem relativa, e o mesmo buffer auxiliar é reaproveitado na recursão.
+
 ## Exemplos
 
 Ambas as buscas encontram 5 no índice 2 de {1, 3, 5} e retornam −1 quando não há correspondência.

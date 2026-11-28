@@ -6,6 +6,10 @@ Divide uma tarefa recursivamente e combina resultados em um pool próprio. Recur
 
 Use Fork/Join para trabalho de CPU que divide a entrada em partes independentes e depois combina os resultados, como calcular estatísticas sobre um grande conjunto de números. Um limite mínimo de trabalho por tarefa ajuda a manter o custo da divisão sob controle.
 
+## Como funciona
+
+Uma `RecursiveTask` pode enfileirar uma parte com `fork()`, calcular a outra na thread atual e combinar com o resultado de `join()`. Workers ociosos podem obter tarefas pendentes de outros workers. O limiar decide quando calcular em um laço, reduzindo a criação de subtarefas pequenas.
+
 ## Exemplos
 
 A soma de 1, 2, 3 e 4 é 10.

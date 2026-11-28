@@ -8,6 +8,10 @@ Switch expressão foi preview no Java 12 e 13 e tornou-se definitivo no 14.
 
 Use uma expressão `switch` quando cada caso produz um valor, como converter um estado de pedido em um rótulo. Um bloco com `yield` permite fazer um cálculo intermediário antes de devolver o valor do caso.
 
+## Como funciona
+
+Uma expressão `switch` precisa produzir um valor para cada entrada aceita ou terminar com uma exceção. Braços com seta executam apenas o caso selecionado. Em um braço escrito como bloco, `yield` entrega o valor calculado à expressão `switch` que o contém.
+
 ## Exemplos
 
 O modo curto resulta em Java e o longo resulta em Linguagem Java.

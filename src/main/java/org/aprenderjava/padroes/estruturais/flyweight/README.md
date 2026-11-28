@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Flyweight quando muitos objetos repetem os mesmos dados e essa repetição tem um custo relevante de memória. Num mapa com milhares de marcadores, os marcadores de um mesmo tipo podem compartilhar o ícone e o estilo, enquanto cada marcador mantém sua própria coordenada.
 
+## Como funciona
+
+Separe o estado intrínseco, compartilhável e estável, do estado extrínseco, que varia a cada ocorrência. A fábrica usa uma chave para devolver a instância já criada quando os dados compartilháveis são iguais. No capítulo, a chave é a letra. A posição fica no objeto que representa a ocorrência.
+
 ## Exemplos
 
 Duas ocorrências de J compartilham a mesma instância.

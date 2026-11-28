@@ -8,6 +8,10 @@ Recurso experimental do JDK 21 (JEP 443). Ative o perfil Maven preview.
 
 Use `_` quando uma estrutura contém dados que precisam ser reconhecidos como parte de um padrão, mas que a operação atual dispensa. Para mostrar apenas o título de um item, o padrão pode extrair o título e descartar os outros componentes. Isso deixa visível quais dados o código usa.
 
+## Como funciona
+
+Em um padrão de record, `_` permite aceitar o valor de um componente sem criar uma variável que possa ser lida. O padrão externo ainda precisa corresponder ao tipo do record. Em um `for` aprimorado, `_` ocupa a posição da variável de cada elemento e o corpo continua executando normalmente para cada item.
+
 ## Exemplos
 
 O padrão de Aula preserva o tema e ignora a duração.

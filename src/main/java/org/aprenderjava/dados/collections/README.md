@@ -6,6 +6,10 @@ Compara estruturas que representam ordenação, unicidade, associação e priori
 
 Use `List` para manter itens em sequência, `Set` para eliminar duplicatas e `Map` para pesquisar por uma chave. Uma fila FIFO atende tarefas por ordem de chegada, uma `Deque` permite trabalhar nas duas pontas e uma `PriorityQueue` seleciona primeiro o item de maior prioridade na ordem definida, como a próxima entrega pelo prazo.
 
+## Como funciona
+
+`ArrayList` oferece acesso por índice e precisa deslocar itens em inserções no meio. `LinkedHashSet` elimina duplicatas e mantém a ordem de inserção. `LinkedHashMap` preserva essa ordem para as chaves. Em `PriorityQueue`, o comparador define o elemento da cabeça do heap. Retire com `poll()` sucessivamente para ler por prioridade.
+
 ## Exemplos
 
 A lista permite duplicatas, o conjunto as remove, a fila retira primeiro o mais antigo e a pilha retira o último. O heap retorna 1 antes de 3.

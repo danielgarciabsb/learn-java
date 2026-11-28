@@ -8,6 +8,10 @@ Lambdas, referências a métodos e java.util.function chegaram no Java 8.
 
 Use lambdas para passar uma regra a um método, como filtrar produtos disponíveis ou escolher a ordem de uma lista. Quando a regra apenas chama um método existente, uma referência como `Produto::preco` deixa a operação explícita e pode ser reutilizada em um `Comparator`.
 
+## Como funciona
+
+O compilador usa o tipo esperado para associar a lambda ao único método abstrato da interface funcional. Em `Predicate<String>`, a expressão fornece a implementação de `test`. Variáveis locais capturadas precisam ser finais ou efetivamente finais. A regra vale para a variável capturada, enquanto o objeto referenciado pode continuar mutável.
+
 ## Exemplos
 
 O predicado seleciona java e jdk. A referência String::length mede cada palavra e o pipeline produz java tem 4 e jdk tem 3.

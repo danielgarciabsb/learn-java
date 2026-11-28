@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Builder para montar um objeto com vários parâmetros opcionais ou escolhas que precisam ser validadas em conjunto. Um cliente HTTP, por exemplo, pode exigir um endereço e permitir configurar timeout, cabeçalhos e política de redirecionamento em etapas nomeadas antes de construir a configuração.
 
+## Como funciona
+
+O Builder guarda os valores intermediários em um objeto de montagem. Cada opção retorna o montador para continuar a configuração. `construir()` passa os valores ao produto, que valida suas invariantes no construtor. O produto tem seus próprios campos finais, de modo que alterar o montador depois da construção afeta somente montagens futuras.
+
 ## Exemplos
 
 Uma consulta chamada cursos vem com limite 10 por padrão.

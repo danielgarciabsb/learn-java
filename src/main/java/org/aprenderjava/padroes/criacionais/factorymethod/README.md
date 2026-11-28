@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Factory Method quando uma classe define um fluxo comum e suas subclasses escolhem o objeto usado em uma etapa. Um exportador pode sempre ler dados, gravar e registrar o resultado, enquanto as subclasses fornecem um escritor de CSV ou de JSON.
 
+## Como funciona
+
+A classe base executa o fluxo comum e chama um método de criação sobrescrito pelas subclasses. O fluxo usa o produto pelo contrato declarado, enquanto a implementação concreta do criador decide que objeto entregar. No exemplo, `notificar()` usa o canal produzido por `criarCanal()` e aplica o mesmo formato de confirmação.
+
 ## Exemplos
 
 O notificador de e-mail envia a mensagem e o criador registra o resultado.

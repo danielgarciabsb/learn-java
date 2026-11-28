@@ -6,6 +6,10 @@ Compila padrões e usa grupos para extrair ou validar texto. Pattern pode ser re
 
 Use expressões regulares para reconhecer formatos de texto, como localizar códigos de pedido em um log ou verificar a estrutura de um número de protocolo. Grupos de captura permitem extrair somente a parte de interesse, como o ano embutido em um identificador.
 
+## Como funciona
+
+`Pattern` contém a expressão compilada. Cada `Matcher` mantém a posição de busca em uma entrada. `find()` avança para a próxima correspondência, enquanto `matches()` testa toda a região. O grupo zero contém o trecho completo encontrado, e os parênteses de captura numerados permitem ler partes específicas.
+
 ## Exemplos
 
 A busca em JAVA-21 e JVM-17 retorna os identificadores 21 e 17.

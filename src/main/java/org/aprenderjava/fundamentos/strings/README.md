@@ -6,6 +6,10 @@ Manipula texto e distingue unidades UTF-16 de pontos de código. String é imut�
 
 Use `String` para armazenar e comparar nomes, mensagens e identificadores. Use `StringBuilder` quando estiver montando texto em etapas, como ao gerar várias linhas de um relatório. Ao cortar um texto que pode conter emojis, considere os pontos de código para evitar separar um par UTF-16.
 
+## Como funciona
+
+`String.equals` compara o conteúdo em unidades UTF-16. `length()` conta essas unidades, e um ponto de código fora do plano básico ocupa duas delas. Conte pontos de código com `codePointCount` quando essa for a unidade desejada. `StringBuilder.append()` altera o acumulador, e `toString()` entrega uma string imutável com o conteúdo atual.
+
 ## Exemplos
 
 O primeiro exemplo conta três unidades UTF-16 e dois pontos de código em A seguido de um emoji. O segundo gera Java 21.

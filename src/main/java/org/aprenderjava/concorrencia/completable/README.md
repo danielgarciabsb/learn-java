@@ -8,6 +8,10 @@ CompletableFuture chegou no Java 8. O exemplo de teste usa failedFuture, adicion
 
 Use `CompletableFuture` quando o resultado passa por várias etapas ou depende de operações independentes. Um checkout pode consultar frete e disponibilidade em paralelo, juntar os resultados e então obter o prazo final. Cada etapa pode tratar suas falhas ou propagá-las ao chamador.
 
+## Como funciona
+
+Cada operação de composição cria uma etapa que depende da conclusão da anterior. `thenApply` transforma o valor, `thenCompose` espera a etapa devolvida pela função e `thenCombine` depende de duas conclusões. Para controlar onde a função roda, use a forma `Async` com um executor explícito. As formas sem `Async` podem executar na thread que completa a etapa. [API de CompletableFuture no JDK 21](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/CompletableFuture.html)
+
 ## Exemplos
 
 Duas tarefas de valores 8 e 13 são combinadas e produzem Java 21.

@@ -6,6 +6,10 @@ Percorre um grafo com lista de adjacências por largura e por profundidade. BFS 
 
 Use grafos para representar conexões, como estações ligadas por linhas ou dependências entre módulos. A busca em largura (BFS) encontra um caminho com menos ligações quando todas têm o mesmo custo. A busca em profundidade (DFS) explora um ramo por vez, o que ajuda a visitar dependências e identificar ciclos.
 
+## Como funciona
+
+A lista de adjacências guarda os vizinhos de cada vértice. BFS usa uma fila e marca cada vértice ao enfileirá-lo. DFS marca ao entrar no vértice e segue um vizinho antes de retornar. O conjunto de visitados evita repetir nós em ciclos e permite que os percursos custem `O(V + E)` na parte alcançada do grafo.
+
 ## Exemplos
 
 Em um grafo com ciclo, BFS visita A, B, C, D. DFS visita A, B, D, C.

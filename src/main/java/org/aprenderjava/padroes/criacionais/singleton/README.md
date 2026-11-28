@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Singleton quando existe uma razão concreta para compartilhar exatamente uma instância no escopo escolhido, como um catálogo de códigos fixos da aplicação. O padrão fornece acesso à mesma instância. Passar essa instância aos consumidores pelo construtor mantém a dependência visível.
 
+## Como funciona
+
+O `enum` do capítulo tem uma constante que é criada durante a inicialização do tipo. As consultas a essa constante obtêm a mesma referência para aquele carregador de classes. A JVM garante que as threads vejam a instância inicializada. Se a instância guardar estado mutável, as alterações nesse estado precisam de sua própria sincronização.
+
 ## Exemplos
 
 Dois acessos a INSTANCIA produzem a mesma referência.

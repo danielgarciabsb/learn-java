@@ -6,6 +6,10 @@ Define tipos parametrizados e separa quem produz dados de quem os recebe. Uma li
 
 Use generics para escrever estruturas e operações reaproveitáveis com verificação de tipos em compilação. Um `Repositorio<Pedido>` pode compartilhar a mesma interface que um `Repositorio<Cliente>`. Limites com `extends` e `super` são úteis quando um método precisa aceitar fontes e destinos relacionados, como ler inteiros e copiá-los para uma lista de números.
 
+## Como funciona
+
+`List<Integer>` e `List<Number>` são tipos distintos. Com `List<? extends Number>`, a leitura é segura como `Number`, enquanto a escrita fica restrita pelo subtipo desconhecido. Com `List<? super Integer>`, inserir um `Integer` é seguro e a leitura é garantida como `Object`. A assinatura de `copiar` usa essas duas regras para ligar origem e destino.
+
 ## Exemplos
 
 Soma 2, 3 e 4, e copia uma lista de Integer para uma lista de Number.

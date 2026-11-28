@@ -6,6 +6,10 @@ Demonstra sobrecarga, parâmetros, escopo local e membros de instância e estát
 
 Use métodos para dar nome a operações como `calcularFrete` e reutilizá-las. A sobrecarga oferece a mesma operação para entradas diferentes. Use membros `static` quando a operação independe do estado de um objeto, e `final` para impedir a reatribuição de uma variável, como um limite configurado.
 
+## Como funciona
+
+O compilador resolve uma sobrecarga a partir dos tipos dos argumentos e das assinaturas disponíveis. Cada parâmetro recebe uma cópia do valor passado, inclusive quando o valor é uma referência. O estado `static` pertence à classe, estado de instância pertence ao objeto e `final` em uma referência fixa qual objeto a variável aponta após a atribuição.
+
 ## Exemplos
 
 Os exemplos sobrecarregam descrever para int e String e mostram o parâmetro primitivo com escopo local.

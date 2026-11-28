@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Observer quando uma mudança precisa avisar vários interessados de forma independente. Ao registrar a atualização de um produto, um publicador pode avisar o painel de estoque e o serviço de alertas. Cada assinante decide como reagir e pode cancelar sua inscrição.
 
+## Como funciona
+
+O publicador mantém um conjunto de inscrições e invoca cada observador por um contrato comum. O capítulo copia a lista de inscrições no início da publicação, protegendo essa passagem de alterações feitas durante uma notificação. O cancelamento retira aquela inscrição das publicações seguintes.
+
 ## Exemplos
 
 Um observador recebe Java quando o boletim publica.

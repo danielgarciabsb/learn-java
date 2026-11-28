@@ -6,6 +6,10 @@ Calcula áreas de figuras através de um contrato compartilhado. A interface dec
 
 Modele comportamentos intercambiáveis por uma interface, como `MeioDePagamento` para cartão e transferência. Cada implementação protege seu próprio estado, enquanto o checkout trabalha com o contrato comum. A composição encaixa o meio de pagamento no checkout, e a herança é útil quando as variantes realmente compartilham um contrato e comportamento.
 
+## Como funciona
+
+A variável pode ter o tipo da interface enquanto guarda uma referência a um objeto concreto. Para métodos de instância sobrescritos, o Java escolhe a implementação pelo tipo do objeto em execução. Um campo privado impede acesso direto por clientes e permite que a classe concentre as mudanças de estado em operações que verificam suas regras.
+
 ## Exemplos
 
 A área total de um retângulo 3 × 4 e de uma figura de área fixa 5 é 17.

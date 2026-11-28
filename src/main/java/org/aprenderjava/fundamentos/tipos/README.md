@@ -6,6 +6,10 @@ Demonstra como valores primitivos e referências se comportam. Uma declaração 
 
 Use tipos primitivos para valores simples, como a quantidade de itens de um carrinho. Use referências quando uma variável precisa apontar para um objeto com estado e comportamento. Por exemplo, `new Pedido()` cria um pedido, e duas variáveis que apontam para ele observam as mesmas alterações.
 
+## Como funciona
+
+Uma variável primitiva contém o próprio valor. Uma variável de referência contém a referência a um objeto ou `null`. A expressão `new` aloca a instância, executa a inicialização e o construtor e, quando a construção termina com sucesso, devolve a referência. Atribuir uma referência a outra variável cria um segundo caminho para o mesmo objeto, como acontece com as duas caixas do exemplo.
+
 ## Exemplos
 
 O exemplo copia um int, cria uma caixa com new, copia a referência e altera o objeto pela segunda variável.

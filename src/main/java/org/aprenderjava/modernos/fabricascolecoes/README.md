@@ -8,6 +8,10 @@ As fábricas of chegaram no Java 9 e as fábricas copyOf no 10.
 
 Use `List.of`, `Set.of` e `Map.of` para criar conjuntos pequenos de valores conhecidos, como formatos aceitos, opções de menu ou mapeamentos fixos. Use `List.copyOf` ao capturar a lista atual de dados que outra parte do programa ainda pode modificar.
 
+## Como funciona
+
+As fábricas `of` validam os elementos ao construir a coleção e entregam uma estrutura que rejeita operações de modificação. `Set.of` rejeita elementos duplicados, e `Map.of` rejeita chaves duplicadas. `List.copyOf` captura os elementos atuais da origem. Essa cópia é superficial, por isso os objetos contidos podem continuar mutáveis.
+
 ## Exemplos
 
 O exemplo cria uma lista Java e JVM, um conjunto de versões e um mapa de nomes.

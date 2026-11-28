@@ -6,6 +6,10 @@ Executa SQL parametrizado e agrupa alterações em uma transação JDBC. Prepare
 
 Use JDBC quando quiser enviar SQL diretamente ao banco, como gerar um relatório ou gravar dados de uma importação. Passe valores ao `PreparedStatement` por parâmetros. Use transações quando as alterações precisam ser confirmadas juntas, como gravar um pedido e os seus itens.
 
+## Como funciona
+
+Uma `Connection` carrega o estado da transação. Com autocommit desativado, várias alterações aguardam o mesmo `commit`. Um `rollback` desfaz as que ainda estão pendentes. Um `PreparedStatement` recebe SQL com posições `?` e vincula os valores separadamente. Para consultar, avance o cursor com `ResultSet.next()` antes de ler as colunas da linha atual.
+
 ## Exemplos
 
 O teste insere e encontra o tema Java em H2 em memória.

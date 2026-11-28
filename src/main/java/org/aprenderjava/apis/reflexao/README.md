@@ -6,6 +6,10 @@ Inspeciona um tipo e lê metadados em tempo de execução. O objeto Class descre
 
 Use anotações para declarar informações que uma ferramenta ou framework pode interpretar, como indicar que um método deve ser descoberto como teste. A reflexão permite consultar esses metadados em execução quando os tipos não são conhecidos antecipadamente.
 
+## Como funciona
+
+`@Target` limita os lugares em que uma anotação pode aparecer. `@Retention(RUNTIME)` permite que a JVM ofereça essa anotação à reflexão. Um objeto `Class` dá acesso aos metadados. `getDeclaredMethods()` enumera o que o tipo declara, e `isAnnotationPresent()` permite filtrar apenas os métodos que carregam a anotação desejada.
+
 ## Exemplos
 
 O tipo Curso tem a anotação Tema com valor Java.

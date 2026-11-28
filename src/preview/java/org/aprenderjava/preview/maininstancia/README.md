@@ -8,6 +8,10 @@ JEP 445, primeira preview no JDK 21.
 
 Use um `main` de instância ou uma classe sem nome para explorar a inicialização de programas pequenos, como exemplos introdutórios de linha de comando. O programa pode começar com poucas declarações e, quando o `main` está em uma classe nomeada, acessar o estado da instância na qual o lançador o invoca.
 
+## Como funciona
+
+O lançador Java 21 com preview pode localizar uma variante de `main` sem parâmetros e executá-la como método de instância. Para isso, cria a instância da classe escolhida. Em `Ola.java`, o compilador cria uma classe implícita para conter o `main`. O teste usa o lançador em modo fonte para demonstrar essa forma.
+
 ## Exemplos
 
 O arquivo-fonte com classe sem nome imprime Java 21.

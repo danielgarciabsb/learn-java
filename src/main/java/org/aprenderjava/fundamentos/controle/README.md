@@ -6,6 +6,10 @@ Usa if, switch, for, while e do-while para dirigir a execução. If decide com u
 
 Use condicionais para escolher uma ação, como aprovar um pedido dentro do limite de crédito. Use `for` para percorrer uma coleção ou um intervalo conhecido, `while` para continuar até um evento e `do-while` para executar pelo menos uma tentativa, como mostrar um menu interativo.
 
+## Como funciona
+
+Em `for` e `while`, a condição é avaliada antes de cada execução do corpo. Em `do-while`, ela é avaliada depois do corpo. Um `switch` com rótulos clássicos pode seguir executando o próximo caso após o primeiro selecionado. `break` encerra essa execução no ponto escolhido.
+
 ## Exemplos
 
 O exemplo classifica uma nota, indica um dia pelo switch e compara os três tipos de laço.

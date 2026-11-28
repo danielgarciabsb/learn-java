@@ -14,7 +14,7 @@ export PATH="$JAVA_HOME/bin:$PATH"
 ./mvnw -Dtest=TiposEInstanciasTest test
 ```
 
-Comece pela seção **Para que serve** do capítulo para ver em que situações o assunto se aplica. Depois, execute o teste e tente resolver o exercício antes de consultar a solução. Na IDE, também é possível rodar cada classe JUnit diretamente.
+Comece por **Para que serve** para entender quando aplicar o assunto. Em **Como funciona**, veja o mecanismo, as garantias e os limites. Depois, execute o teste e tente resolver o exercício antes de consultar a solução. Na IDE, também é possível rodar cada classe JUnit diretamente.
 
 Para abrir o capítulo de MVC no navegador, execute `./mvnw spring-boot:run` e acesse [o catálogo local](http://127.0.0.1:8080/mvc). O mesmo catálogo está no JAR gerado pelo build.
 

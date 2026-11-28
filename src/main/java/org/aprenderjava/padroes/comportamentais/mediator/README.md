@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Mediator quando vários componentes precisam reagir uns aos outros e as regras dessa interação devem ficar em um ponto só. Num formulário de reserva, o mediador pode atualizar os horários ao selecionar uma data e habilitar o botão depois que todos os campos obrigatórios forem preenchidos.
 
+## Como funciona
+
+Os participantes enviam eventos ou solicitações ao mediador. Ele conhece quem participa e decide quais destinatários devem reagir. No capítulo, `Sala` controla a distribuição e exclui o remetente. Para mudar a regra de entrega, a alteração fica na sala e os participantes continuam chamando o mesmo método.
+
 ## Exemplos
 
 Ana envia Java a Bia usando a sala.

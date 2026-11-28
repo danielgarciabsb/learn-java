@@ -8,6 +8,10 @@ Record patterns e pattern matching para switch se tornaram definitivos no Java 2
 
 Use padrões de record e `switch` ao receber variantes de eventos com dados diferentes. Um processador de encomendas pode extrair o número e a data de um evento de envio e usar uma guarda para escolher o tratamento especial de uma entrega expressa.
 
+## Como funciona
+
+O `switch` testa padrões na ordem dos casos aplicáveis. Um record pattern usa os componentes declarados para decompor o valor, e a guarda `when` é avaliada após a correspondência do padrão. Um caso mais amplo colocado antes de um caso dominado pode tornar o segundo inalcançável e causar erro de compilação.
+
 ## Exemplos
 
 Uma aula Java de 20 minutos se torna Java (20 min). Um grupo com duração total zero é rotulado como vazio.

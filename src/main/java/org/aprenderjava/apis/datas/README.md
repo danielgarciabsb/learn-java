@@ -8,6 +8,10 @@ A API java.time chegou no Java 8.
 
 Use `LocalDate` para um prazo expresso como dia do calendário, `Instant` para registrar o momento de um evento e um fuso como `Europe/Lisbon` para apresentá-lo na hora local. Injetar um `Clock` ajuda a testar regras como o vencimento de uma assinatura sem depender do relógio real.
 
+## Como funciona
+
+`Instant` identifica um ponto na linha do tempo. `ZonedDateTime` combina instante, data, hora e regras do fuso. A diferença aparece quando o relógio local adianta ou atrasa. Operações com `LocalDate`, como `plusDays(1)`, avançam pelo calendário civil. Um `Clock` define de onde vêm o instante atual e o fuso usados no cálculo.
+
 ## Exemplos
 
 Em Lisboa, 2024-03-31T01:30:00Z corresponde a 02:30 no início do horário de verão.

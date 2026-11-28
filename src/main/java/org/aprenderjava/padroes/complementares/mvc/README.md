@@ -11,6 +11,10 @@ Spring MVC encaminha a requisição para o controller. O controller chama o mode
 
 Use MVC em aplicações que recebem requisições e apresentam dados em uma interface. Num catálogo de produtos, o controller recebe o filtro da URL, o modelo fornece os dados e aplica as regras de seleção, e a vista renderiza a lista. Mudanças no HTML ficam concentradas na vista.
 
+## Como funciona
+
+O Spring MVC encaminha o `GET /mvc` ao método anotado com `@GetMapping`. O controller consulta o catálogo e adiciona os resultados ao `Model` com a chave `assuntos`. O nome `catalogo` resolve o template Thymeleaf, que itera sobre o atributo para escrever o HTML devolvido na resposta.
+
 ## Exemplos
 
 `GET /mvc` mostra os quatro assuntos. `GET /mvc?categoria=java` mostra os dois assuntos de Java, e `GET /mvc?categoria=padroes` mostra Builder e Strategy. Uma categoria desconhecida ou vazia retorna HTTP 400.

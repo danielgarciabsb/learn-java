@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Command quando uma ação precisa ser representada como dado para entrar em uma fila, ter histórico ou poder ser desfeita. Um editor pode transformar cada clique de formatação em um comando que guarda o documento, o trecho selecionado e as informações necessárias para desfazer a mudança.
 
+## Como funciona
+
+O comando reúne o receptor e os argumentos necessários para executar uma ação. O invocador conhece as operações `executar()` e `desfazer()` e registra as ações concluídas. Para desfazer edições em sequência, retira o comando mais recente do histórico e o invoca com as informações que o próprio comando guardou.
+
 ## Exemplos
 
 O comando acrescenta Java. O resultado pertence ao editor.

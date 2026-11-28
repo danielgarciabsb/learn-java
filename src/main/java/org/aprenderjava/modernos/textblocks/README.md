@@ -8,6 +8,10 @@ Text blocks e String.formatted tornaram-se disponíveis de forma definitiva no J
 
 Use text blocks para escrever conteúdo multilinha diretamente no código, como SQL estático, JSON de teste ou mensagens formatadas. A estrutura do texto fica visível no editor. Ao escrever SQL com valores vindos do usuário, passe esses valores por parâmetros na execução.
 
+## Como funciona
+
+O compilador remove a indentação incidental comum e normaliza as quebras de linha antes de interpretar as sequências de escape. O conteúdo resultante é uma `String`. No exemplo, os dois espaços que excedem a margem comum permanecem e a posição do delimitador final mantém a última quebra de linha.
+
 ## Exemplos
 
 O bloco contém Java, depois uma linha com dois espaços seguida de JVM e uma quebra final.

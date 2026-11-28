@@ -8,6 +8,10 @@ Tipos selados tornaram-se definitivos no Java 17.
 
 Use uma hierarquia selada quando você controla todas as variantes de um domínio, como pagamento aprovado, recusado ou pendente. Isso documenta quais estados o sistema representa e permite que um `switch` exaustivo ajude a localizar os pontos que precisam ser revistos ao acrescentar uma variante.
 
+## Como funciona
+
+`sealed` restringe as implementações ou subclasses diretas aos tipos permitidos. Cada subtipo controla o próximo nível com `final`, `sealed` ou `non-sealed`. Um `record` já é final. O compilador usa as variantes conhecidas para verificar se um `switch` cobre toda a hierarquia.
+
 ## Exemplos
 
 O resultado de uma importação pode ser Sucesso ou Falha, e a reflexão confirma exatamente os dois subtipos.

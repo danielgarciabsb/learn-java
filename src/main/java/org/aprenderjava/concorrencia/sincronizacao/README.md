@@ -6,6 +6,10 @@ Compara interleavings, monitores, atomics, volatile e atualização atômica de 
 
 Use sincronização quando várias threads acessam dados compartilhados e uma atualização precisa preservar uma regra, como aumentar um contador sem perder incrementos. Atomics atendem operações simples sobre um valor, bloqueios protegem operações compostas e `volatile` ajuda a publicar sinais como o pedido de encerramento.
 
+## Como funciona
+
+Liberar um monitor em `synchronized` publica as escritas que precedem a liberação para uma aquisição posterior do mesmo monitor. Escrever em `volatile` publica para uma leitura posterior daquele campo. Isso resolve visibilidade na publicação do exemplo, mas um incremento compartilhado precisa de uma operação única, como `AtomicInteger.incrementAndGet()`, ou de uma seção protegida. [Modelo de memória do Java](https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html)
+
 ## Exemplos
 
 Duas tarefas leem 0 antes de escrever e o contador inseguro termina em 1. As versões protegidas chegam a 2.

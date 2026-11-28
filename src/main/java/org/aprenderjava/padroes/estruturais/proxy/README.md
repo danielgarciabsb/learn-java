@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Proxy para intermediar o acesso a um objeto pela mesma interface. Um visualizador pode apresentar uma imagem no documento e usar um proxy que só carrega o arquivo quando a imagem precisa ser exibida. A criação tardia fica encapsulada na camada que controla o acesso.
 
+## Como funciona
+
+O proxy implementa o contrato do objeto representado e recebe todas as chamadas feitas por sua referência. Ele pode verificar uma permissão, criar o objeto sob demanda ou encaminhar uma operação remota antes de devolver o resultado. No exemplo, `DocumentoProtegido` autoriza a chamada antes de executar `ler()` no documento real.
+
 ## Exemplos
 
 O usuário leitor obtém o conteúdo Java.

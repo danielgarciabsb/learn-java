@@ -8,6 +8,10 @@ Recurso experimental do JDK 21 (JEP 442). Ative o perfil Maven preview.
 
 Use a API de memória estrangeira quando precisar trabalhar com blocos de memória fora do heap, como ler dados binários que seguem o layout de uma estrutura usada por código nativo. Defina o layout de cada campo e escolha uma arena que cubra o período em que o segmento será lido ou escrito.
 
+## Como funciona
+
+`Arena` controla a vida útil dos segmentos alocados. `MemorySegment` representa uma região delimitada, e o `ValueLayout` define o tipo de acesso, tamanho e alinhamento. O acesso por índice usa o tamanho do layout para calcular a posição e verifica os limites. Fechar a arena do capítulo libera a memória nativa, e tentativas posteriores de acessar o segmento lançam uma exceção.
+
 ## Exemplos
 
 Uma célula JAVA_INT armazena e devolve 21.

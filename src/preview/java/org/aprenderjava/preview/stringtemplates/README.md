@@ -8,6 +8,10 @@ Recurso experimental do JDK 21 (JEP 430). Ative o perfil Maven preview.
 
 String Templates foram uma experiência para compor texto legível com valores calculados no próprio template. Um exemplo de uso seria montar uma mensagem de diagnóstico com o identificador e o tempo de execução de uma tarefa. No perfil Java 21, é possível praticar sintaxe e ver como o processador recebe o texto e os valores dinâmicos.
 
+## Como funciona
+
+O template é composto de fragmentos de texto e expressões. O Java avalia as expressões e disponibiliza ao processador os fragmentos e os respectivos valores. `STR` intercala o texto e a representação dos valores em uma `String`. Esse processamento produz texto bruto, que ainda pode exigir codificação conforme o formato de destino.
+
 ## Exemplos
 
 Java e 21 produzem Tema: Java (21).

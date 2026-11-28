@@ -6,6 +6,10 @@ Representa estados finitos com enum e cria tipos associados a um pedido. Uma con
 
 Use `enum` para representar opções conhecidas, como os estados de uma entrega. Uma classe interna ajuda a modelar objetos que dependem de uma instância externa, como o iterador de uma coleção. Uma classe aninhada estática pode agrupar um tipo auxiliar, como o montador de uma configuração.
 
+## Como funciona
+
+Uma constante de `enum` é uma instância nomeada do tipo e pode guardar campos inicializados no construtor. Uma classe interna de instância está ligada a um objeto externo e consegue acessar seu estado, como faz `pedido.new Recibo()`. Uma classe aninhada `static` tem seu ciclo de vida independente desse objeto.
+
 ## Exemplos
 
 Um pedido pago emite o recibo 42 pago.

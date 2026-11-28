@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Composite para tratar elementos individuais e grupos com a mesma operação. Num explorador de arquivos, arquivos e pastas podem oferecer `tamanho()`. Um arquivo informa seu tamanho, e uma pasta agrega o tamanho dos filhos, inclusive de outras pastas.
 
+## Como funciona
+
+Folhas e grupos implementam o mesmo contrato. Uma folha calcula o próprio resultado. Um grupo aplica a operação aos filhos e agrega seus resultados, e cada filho pode ser outro grupo. Isso torna a chamada uniforme em qualquer nível, desde que a estrutura mantenha a forma de árvore.
+
 ## Exemplos
 
 Um grupo com aulas de 10 e 20 minutos dura 30.

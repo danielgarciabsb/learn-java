@@ -8,6 +8,10 @@ Streams, modo paralelo e Collectors chegaram no Java 8.
 
 Use streams para expressar um processamento em etapas, como filtrar pedidos pagos, extrair seus valores e somá-los. Os collectors ajudam a produzir resumos por grupo, como o total por cidade. Avalie paralelismo quando houver processamento suficiente, operações independentes e uma medição indicar benefício.
 
+## Como funciona
+
+As operações intermediárias descrevem um pipeline e o consumo começa na operação terminal. Um collector pode criar acumuladores parciais e combiná-los ao executar em paralelo. A operação de combinação precisa ser associativa e as funções devem evitar depender de estado externo mutável para produzir um resultado previsível.
+
 ## Exemplos
 
 A soma paralela dos quadrados de 1 a 4 resulta em 30. O pipeline agrupa palavras em contagens pelo comprimento.

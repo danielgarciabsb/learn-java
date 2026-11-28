@@ -8,6 +8,10 @@ Este padrão faz parte dos 23 padrões do catálogo GoF.
 
 Use Template Method quando várias implementações seguem uma sequência fixa de passos e algumas etapas variam. Uma rotina de importação pode sempre ler, validar e gravar dados nessa ordem. As subclasses de CSV e JSON implementam apenas a leitura específica de cada formato.
 
+## Como funciona
+
+O método de template chama os passos em uma ordem definida na classe base. Declarar esse método `final` protege a sequência de sobrescritas. Passos abstratos exigem uma implementação e passos com implementação padrão podem ser reutilizados ou ajustados. O relatório do capítulo mantém a montagem e permite mudar a formatação.
+
 ## Exemplos
 
 A saída de texto é Temas seguida de Java na linha seguinte.

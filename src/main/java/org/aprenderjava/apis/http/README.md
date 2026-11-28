@@ -8,6 +8,10 @@ HttpClient se tornou definitivo no Java 11. Os testes usam o fechamento de HttpC
 
 Use `HttpClient` para consumir outro serviço por HTTP, como consultar uma transportadora pelo prazo de entrega. Configure prazos, examine o status da resposta e escolha uma chamada assíncrona quando puder avançar com outras tarefas enquanto a resposta chega.
 
+## Como funciona
+
+`HttpRequest` contém endereço, método, cabeçalhos e eventual corpo. `HttpClient` realiza a troca e entrega um `HttpResponse` cujo corpo é convertido pelo handler escolhido. Um `404` chega normalmente como resposta. Uma falha de transporte chega como exceção ou como conclusão excepcional no futuro devolvido por `sendAsync`.
+
 ## Exemplos
 
 O servidor local de teste devolve Java e status 200 para /curso.

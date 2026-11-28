@@ -6,6 +6,10 @@ Percorre arrays, copia elementos e calcula a soma de uma matriz irregular. Array
 
 Use um array quando o tamanho é conhecido, como os 12 valores mensais de um ano. Use uma matriz para representar dados com linhas e colunas, como um tabuleiro ou as notas de cada turma. Uma cópia das linhas permite editar um cenário sem alterar os dados de origem.
 
+## Como funciona
+
+O tamanho é fixado na criação do array. O acesso por índice é direto e o Java verifica se o índice está entre zero e `length - 1`. Em `int[][]`, cada posição do array externo guarda a referência para uma linha. Clonar só o array externo copia essas referências, portanto a cópia independente clona também cada linha.
+
 ## Exemplos
 
 O exemplo copia um vetor, altera apenas a cópia e soma as linhas {1, 2} e {3}.

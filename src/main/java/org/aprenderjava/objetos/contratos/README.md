@@ -6,6 +6,10 @@ Modela chaves de valor, ordenação natural e cópia defensiva. Objetos iguais p
 
 Use objetos de valor para representar dados comparados pelo conteúdo, como um código de produto. `equals` e `hashCode` sustentam operações de busca em coleções de hash, e `compareTo` define uma ordem natural, como produto e versão. Cópias defensivas protegem instantâneos, como a lista de itens de um pedido fechado.
 
+## Como funciona
+
+Estruturas de hash usam `hashCode()` para localizar candidatos e `equals()` para confirmar a igualdade. Por isso, objetos iguais precisam ter o mesmo hash, e objetos diferentes podem compartilhar um hash. Um conjunto ordenado usa o resultado zero da comparação para decidir equivalência. Ao usar a mesma chave nos dois tipos de coleção, mantenha a ordem coerente com a igualdade.
+
 ## Exemplos
 
 Chaves equivalentes são reconhecidas por HashSet e TreeSet.
